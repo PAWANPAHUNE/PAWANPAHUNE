@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:BC;src:url(fonts/brico-cond.woff2)}@font-face{font-family:Geist;font-weight:100 900;src:url(fonts/geist-latin.woff2)}</style>
+<body><script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/","rapier":"./node_modules/@dimforge/rapier3d-compat/rapier.es.js"}}</script>
+<script type="module">
+import {assets} from './engine.js';const q=new URLSearchParams(location.search);await assets();
+const m=await import('./'+q.get('s')+'.js');const S=await m.default({phone:q.has('phone'),id:q.get('id')});
+window.DUR=S.dur;window.SIZE=S.size;window.STILL=S.still??S.dur*.5;window.seek=S.seek;S.seek(+(q.get('t')||0));window.ready=true;
+</script>

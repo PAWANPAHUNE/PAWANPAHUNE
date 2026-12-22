@@ -1,0 +1,66 @@
+# Someone opens an issue titled "audit: <claim>". auditor/audit.py checks the claim against
+# auditor/facts.json, replies with a verdict, and the tally picture in the README is redrawn.
+name: Audit a claim
+
+on:
+  issues:
+    types: [opened]
+
+permissions: {}
+
+jobs:
+  audit:
+    if: startsWith(github.event.issue.title, 'audit:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ISSUE: ${{ github.event.issue.number }}
+      ISSUE_TITLE: ${{ github.event.issue.title }} # visitor text: only ever read as an environment variable
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check the claim and reply
+        run: |
+          verdict=$(python3 -m auditor.audit reply.md)
+          gh label create "audit-$verdict" --color 2443ff --force
+          gh issue comment "$ISSUE" --body-file reply.md
+          gh issue edit "$ISSUE" --add-label "audit-$verdict"
+          gh issue close "$ISSUE"
+
+  tally:
+    needs: audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    # Every run counts all audits again, so a run that gets skipped here loses nothing.
+    concurrency:
+      group: tally
+    permissions:
+      contents: write
+      issues: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Redraw the tally
+        run: |
+          for verdict in SAFE EDIT BLOCK HUMAN; do
+            count=$(gh issue list --state all --label "audit-${verdict,,}" --limit 5000 --json number --jq length)
+            echo "$verdict=$count"
+          done > counts.txt
+          python3 -m auditor.tally assets/tally.svg < counts.txt
+          git add assets/tally.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update the audit tally"
+          for attempt in 1 2 3; do git push && exit 0; git pull --rebase; done
+          exit 1
