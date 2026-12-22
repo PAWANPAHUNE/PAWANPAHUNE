@@ -16,7 +16,7 @@
 <a href="mailto:pawan262.work@gmail.com"><img src="assets/button-email.svg" height="44" alt="Email"></a>
 </p>
 
-I'm a fourth-year dual-degree student at IIT Kharagpur: Mechanical Engineering with a micro-specialisation in AI, CGPA 8.38, graduating in 2028. I've done four internships and won two hackathons. The stamps above come from my main project, which does the same thing to a language model's answers.
+I'm a fourth-year dual-degree student at IIT Kharagpur: Mechanical Engineering with a micro-specialisation in AI, graduating in 2028. I've done four internships and won two hackathons. The stamps above come from my main project, which does the same thing to a language model's answers.
 
 ## ControlPlane.ai: every answer is audited before you see it
 

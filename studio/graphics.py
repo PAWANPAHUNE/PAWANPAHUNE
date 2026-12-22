@@ -37,10 +37,10 @@ def save(name, w, h, body, title, css=""):
 
 # ---------------------------------------------------------------- internships: one dot per real thing
 JOBS = [
-    ("360", 360, "tanks to keep fuelled", "FOLIOX", "San Francisco", "Jul to Nov 2026"),
-    ("2,944+", 2944, "microbial taxa", "Bioversity & CIAT", "Italy", "May to Jul 2026"),
-    ("700+", 700, "listed firms", "Courser Park", "Bengaluru", "Apr to Jul 2025"),
-    ("1 : 200", 201, "backorders to the rest", "Deakin University", "Australia", "Apr to Aug 2025"),
+    ("360", 360, "tanks to keep fuelled", "FOLIOX", "San Francisco"),
+    ("2,944+", 2944, "microbial taxa", "Bioversity & CIAT", "Italy"),
+    ("700+", 700, "listed firms", "Courser Park", "Bengaluru"),
+    ("1 : 200", 201, "backorders to the rest", "Deakin University", "Australia"),
 ]
 def field(n, cols, pitch, x, y, up, t, delay, uid):
     """n dots in rows of `cols`; grows from y upward (up) or downward."""
@@ -62,16 +62,16 @@ ALT = "One dot per real thing from each internship: 360 tanks at FOLIOX, over 2,
 def dots(theme):
     t = THEMES[theme]; pitch, cols, base = 4.8, 38, 452; step = 219
     b = ""
-    for i, (big, n, unit, org, place, when) in enumerate(JOBS):
+    for i, (big, n, unit, org, place) in enumerate(JOBS):
         x = i * step; g, h = field(n, cols, pitch, x, base, True, t, i * .12, i); b += g; top = base - h
         b += text(unit, x, top - 14, 15, t["soft"]) + text(big, x - 1, top - 38, 40, t["ink"], "display", track=-.02)
         if n == 201: b += hot(x + 21.5 * pitch, base - 2.5 * pitch, t)
-        b += text(org, x, base + 30, 17, t["ink"], "bold") + text(place, x, base + 53, 15, t["soft"]) + text(when, x, base + 75, 15, t["soft"])
-    save(f"internships-{theme}.svg", 840, 540, b, ALT, CSS_DOTS)
+        b += text(org, x, base + 30, 17, t["ink"], "bold") + text(place, x, base + 53, 15, t["soft"])
+    save(f"internships-{theme}.svg", 840, 518, b, ALT, CSS_DOTS)
     # phone: the same dots in wide rows, stacked
     b, y = "", 8; pitch, cols = 5, 76
-    for i, (big, n, unit, org, place, when) in enumerate(JOBS):
-        b += text(big, -1, y + 30, 36, t["ink"], "display", track=-.02) + text(org, 380, y + 12, 16, t["ink"], "bold", "end") + text(f"{place}, {when}", 380, y + 32, 13.5, t["soft"], anchor="end")
+    for i, (big, n, unit, org, place) in enumerate(JOBS):
+        b += text(big, -1, y + 30, 36, t["ink"], "display", track=-.02) + text(org, 380, y + 12, 16, t["ink"], "bold", "end") + text(place, 380, y + 32, 13.5, t["soft"], anchor="end")
         b += text(unit, 0, y + 52, 15, t["soft"]); g, h = field(n, cols, pitch, 0, y + 64, False, t, i * .12, i); b += g
         if n == 201: b += hot(37.5 * pitch, y + 64 + 1.5 * pitch, t)
         y += 64 + h + 36
