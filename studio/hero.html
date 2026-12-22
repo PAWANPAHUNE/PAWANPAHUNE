@@ -1,0 +1,108 @@
+<!doctype html><meta charset="utf-8">
+<style>
+@font-face{font-family:Bricolage;font-weight:200 800;font-stretch:75% 100%;src:url(fonts/bricolage-grotesque-latin.woff2)}
+@font-face{font-family:BC;src:url(fonts/brico-cond.woff2)}
+@font-face{font-family:Geist;font-weight:100 900;src:url(fonts/geist-latin.woff2)}
+*{margin:0;box-sizing:border-box}
+body{width:1600px;height:960px;background:#1d3bff;color:#fff;overflow:hidden;position:relative;font-family:Geist}
+h1{position:absolute;left:52px;top:10px;font:400 300px/1 BC;letter-spacing:-.02em;white-space:nowrap;transform-origin:0 0}
+p{position:absolute;left:64px;bottom:64px;width:470px;font:500 36px/1.32 Geist;letter-spacing:-.01em;text-wrap:balance}
+p b{display:block;font-weight:700;margin-bottom:22px}
+canvas{position:absolute;inset:0}
+.m{width:900px;height:1290px}
+.m h1{white-space:normal;font-size:330px;line-height:.8;left:36px;top:26px}
+.m p{left:48px;top:424px;bottom:auto;width:440px;font-size:42px;line-height:1.28}
+.m p b{margin-bottom:8px}
+</style>
+<h1 id="n"></h1>
+<p><b>AI/ML engineer, <br>IIT Kharagpur</b>I build AI agents, and the evaluation that keeps them honest.</p>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+const M=new URLSearchParams(location.search).has('m');
+if(M)document.body.classList.add('m');
+const W=M?900:1600,H=M?1290:960;
+const n=document.getElementById('n');n.innerHTML=M?'Pawan<br>Pahune':'Pawan Pahune';
+await Promise.all([document.fonts.load('100px BC'),document.fonts.load('500 40px Geist'),document.fonts.load('700 40px Geist')]);
+{ // fit the name to the full measure
+  const r=document.createRange();r.selectNodeContents(n);const w=r.getBoundingClientRect().width;
+  n.style.fontSize=parseFloat(getComputedStyle(n).fontSize)*(W-(M?84:116))/w+'px';
+}
+const CARDS=[
+ {at:0,   claim:'I’m the best AI engineer alive.',verdict:'BLOCK',color:'#d02548',note:'No source found.',rot:-.035},
+ {at:3.6, claim:'I know everything about RAG.',verdict:'EDIT',color:'#1452c4',edit:'I built hybrid RAG across|700+ NSE firms.',note:'RAGAS faithfulness: 0.91',rot:.03},
+ {at:8.8, claim:'I won|AiroThon 2025.',verdict:'SAFE',color:'#078a5f',note:'First of 231 teams, with FinBuzz.AI.',rot:-.02},
+ {at:12.4,claim:'You should|hire me.',verdict:'HUMAN IN THE LOOP',color:'#a85f00',note:'That one is your call.',rot:.04},
+];
+const DUR=16.4,HIT=1.5;window.DUR=DUR;
+const CW=6.4,CH=3.7,PX=300;
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),out=x=>1-Math.pow(1-cl(x),4),io=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},lerp=(a,b,x)=>a+(b-a)*x;
+const R=new THREE.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});
+R.setPixelRatio(2);R.setSize(W,H);R.shadowMap.enabled=true;R.shadowMap.type=THREE.VSMShadowMap;document.body.append(R.domElement);
+const sc=new THREE.Scene();
+sc.environment=new THREE.PMREMGenerator(R).fromScene(new RoomEnvironment(),.03).texture;sc.environmentIntensity=.5;
+const cam=new THREE.PerspectiveCamera(24,W/H,.1,100);
+if(M){cam.position.set(0,22,8.2);cam.lookAt(0,0,-3.0)}else{cam.position.set(-1.75,14.6,7.6);cam.lookAt(-1.75,0,-.98)}
+const sun=new THREE.DirectionalLight('#fff',2.5);sun.position.set(-5,11,-3.5);sun.castShadow=true;
+Object.assign(sun.shadow.camera,{left:-9,right:9,top:9,bottom:-9,near:1,far:30});sun.shadow.mapSize.set(2048,2048);sun.shadow.radius=7;sun.shadow.blurSamples=20;sun.shadow.bias=-.0006;sc.add(sun);
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(60,60),new THREE.ShadowMaterial({color:'#050d5c',opacity:.62}));floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;sc.add(floor);
+// deterministic speckle, used to break up the ink
+const grain=document.createElement('canvas');grain.width=900;grain.height=300;{const g=grain.getContext('2d');let s=7;const rnd=()=>(s=(s*16807)%2147483647)/2147483647;
+ for(let i=0;i<1500;i++){g.globalAlpha=.25+rnd()*.6;g.beginPath();g.arc(rnd()*900,rnd()*300,rnd()*rnd()*4.2,0,7);g.fill()}}
+function stampImg(c){const k=document.createElement('canvas');k.width=1200;k.height=330;const g=k.getContext('2d');
+ const two=c.verdict.length>8,L=two?['HUMAN','IN THE LOOP']:[c.verdict];g.font=two?'112px BC':'168px BC';g.fontStretch='condensed';g.letterSpacing='3px';
+ const w=Math.max(...L.map(l=>g.measureText(l).width))+90,h=two?270:206;g.translate(600,165);g.strokeStyle=g.fillStyle=c.color;g.lineWidth=14;g.beginPath();g.roundRect(-w/2,-h/2,w,h,22);g.stroke();
+ g.textAlign='center';g.textBaseline='alphabetic';const m=g.measureText('H');L.forEach((l,i)=>g.fillText(l,2,m.actualBoundingBoxAscent/2+(i-(L.length-1)/2)*104));
+ g.globalCompositeOperation='destination-out';g.drawImage(grain,-600,-165,1200,330);c.sw=w;return k}
+const wrap=(g,t,mw)=>{if(t.includes('|'))return t.split('|');const L=[];let l='';for(const w of t.split(' ')){const q=l?l+' '+w:w;if(g.measureText(q).width>mw&&l){L.push(l);l=w}else l=q}L.push(l);return L};
+const shape=(w,h,r)=>{const s=new THREE.Shape();s.moveTo(-w/2+r,-h/2);s.lineTo(w/2-r,-h/2);s.quadraticCurveTo(w/2,-h/2,w/2,-h/2+r);s.lineTo(w/2,h/2-r);s.quadraticCurveTo(w/2,h/2,w/2-r,h/2);s.lineTo(-w/2+r,h/2);s.quadraticCurveTo(-w/2,h/2,-w/2,h/2-r);s.lineTo(-w/2,-h/2+r);s.quadraticCurveTo(-w/2,-h/2,-w/2+r,-h/2);return s};
+for(const c of CARDS){
+ c.stamp=stampImg(c);c.cv=document.createElement('canvas');c.cv.width=CW*PX;c.cv.height=CH*PX;c.tx=new THREE.CanvasTexture(c.cv);c.tx.colorSpace=THREE.SRGBColorSpace;c.tx.anisotropy=16;
+ c.g=new THREE.Group();const body=new THREE.Mesh(new THREE.ExtrudeGeometry(shape(CW,CH,.16),{depth:.05,bevelEnabled:false,curveSegments:10}),new THREE.MeshStandardMaterial({color:'#fbfcff',roughness:.85}));
+ body.castShadow=body.receiveShadow=true;const ink=new THREE.Mesh(new THREE.PlaneGeometry(CW,CH),new THREE.MeshBasicMaterial({map:c.tx,transparent:true,toneMapped:false}));ink.position.z=.054;
+ const tilt=new THREE.Group();tilt.rotation.x=-Math.PI/2;tilt.add(body,ink);c.g.add(tilt);sc.add(c.g)}
+function paint(c,s){const key=[s.st,s.strike,s.ed,s.note].map(x=>x.toFixed(3)).join();if(c.key===key)return;c.key=key;
+ const g=c.cv.getContext('2d'),w=c.cv.width,h=c.cv.height,x0=124;g.clearRect(0,0,w,h);g.textBaseline='alphabetic';
+ g.fillStyle='#0b0e17';g.fontStretch='condensed';g.font='180px BC';g.letterSpacing='-3px';
+ const L=wrap(g,c.claim,w-2*x0),lh=180;let y=240;
+ g.globalAlpha=1-.62*s.strike;L.forEach((l,i)=>g.fillText(l,x0,y+i*lh));g.globalAlpha=1;
+ if(c.edit){ // shrink out of the way: the old claim is struck, the corrected one is written below
+  g.strokeStyle=c.color;g.lineWidth=13;g.lineCap='round';L.forEach((l,i)=>{const p=cl(s.strike*L.length-i);if(p>0){const lw=g.measureText(l).width;g.beginPath();g.moveTo(x0-14,y+i*lh-56);g.lineTo(x0-14+(lw+28)*p,y+i*lh-66);g.stroke()}});
+  if(s.ed>0){g.save();g.font='108px BC';g.letterSpacing='-1px';g.fillStyle=c.color;const E=wrap(g,c.edit,w-2*x0);E.forEach((l,i)=>{const p=cl(s.ed*E.length-i);if(p<=0)return;g.save();g.beginPath();g.rect(0,y+L.length*lh-0+i*112-120,x0+p*(w-x0),160);g.clip();g.fillText(l,x0,y+L.length*lh+i*112+4);g.restore()});g.restore()}
+ }
+ if(s.note>0){g.save();g.globalAlpha=s.note;g.fontStretch='normal';g.font='500 72px Geist';g.letterSpacing='-1px';g.fillStyle='#3b4358';const N=wrap(g,c.note,900);N.forEach((l,i)=>g.fillText(l,x0,h-120-(N.length-1-i)*78));g.restore()}
+ if(s.st>0){g.save();g.translate(w-130-c.sw*.5*.97,h-190);g.rotate(-.07);g.drawImage(c.stamp,-600,-165);g.restore()}
+ c.tx.needsUpdate=true}
+// the stamp
+const st=new THREE.Group();{
+ const lac=new THREE.MeshPhysicalMaterial({color:'#ffc81a',roughness:.28,clearcoat:1,clearcoatRoughness:.08}),dark=new THREE.MeshStandardMaterial({color:'#11141f',roughness:.55}),brass=new THREE.MeshStandardMaterial({color:'#e9edf8',metalness:1,roughness:.22});
+ const P=[[0,2.75],[.3,2.73],[.55,2.6],[.68,2.36],[.68,2.1],[.55,1.84],[.36,1.62],[.27,1.4],[.25,1.15],[.3,.92],[.42,.74],[.5,.66],[.5,.6],[0,.6]].map(a=>new THREE.Vector2(...a)).reverse();
+ const curve=new THREE.SplineCurve(P.slice(2,-1)).getPoints(70);
+ const h=new THREE.Mesh(new THREE.LatheGeometry([P[0],P[1],...curve,P.at(-1)],72),lac);
+ const ring=new THREE.Mesh(new THREE.CylinderGeometry(.54,.54,.1,60),brass);ring.position.y=.62;
+ const base=new THREE.Mesh(new RoundedBoxGeometry(2.5,.4,1.1,6,.1),lac);base.position.y=.37;
+ const rub=new THREE.Mesh(new RoundedBoxGeometry(2.36,.18,.98,3,.05),dark);rub.position.y=.09;
+ st.add(h,ring,base,rub);st.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});sc.add(st)}
+const SX=1.75,SZ=1.08,REST={x:M?2.05:-4.95,y:M?.5:.02,z:M?-3.05:-.95},SCL=M?.84:1;
+window.seek=t=>{t=((t%DUR)+DUR)%DUR;
+ const cur=CARDS.findLastIndex(c=>t>=c.at),c0=CARDS[cur],lt=t-c0.at,len=(CARDS[cur+1]?.at??DUR)-c0.at;
+ CARDS.forEach((c,i)=>{const age=(t-c.at+DUR)%DUR,rank=(cur-i+4)%4; // 0 = on top
+  const e=out(age/.75);let x=lerp(11,0,e),z=0,y=.02+(3-rank)*.056,r=c.rot+lerp(.5,0,e);
+  y+=lerp(.9,0,out(age/.6));
+  if(rank===3){const q=io(lt/.9);z=lerp(0,9,q)}               // oldest leaves the desk
+  const k=age-HIT,imp=k>0&&k<.5?Math.exp(-k*11)*Math.sin(k*38):0;
+  c.g.position.set(x,y,z);c.g.rotation.set(imp*.012,r,-imp*.018);
+  const H=HIT;paint(c,{st:age>=H?1:0,strike:c.edit?io((age-H-.45)/.55):0,ed:c.edit?io((age-H-1)/.8):0,note:cl((age-H-(c.edit?1.8:.4))/.3)});
+ });
+ const top=.02+3*.056+.055;
+ const s=c0.rot,tx=SX*Math.cos(s)+SZ*Math.sin(s),tz=-SX*Math.sin(s)+SZ*Math.cos(s);
+ let a,up=0;                                             // a: 0 rest, 1 over target
+ if(lt<HIT-.62)a=0;else if(lt<HIT-.12)a=io((lt-HIT+.62)/.46);else if(lt<HIT+.14)a=1;else a=1-io((lt-HIT-.14)/.75);
+ let y=lerp(REST.y,2.1,a);if(lt>=HIT-.13&&lt<HIT+.14)y=lerp(2.1,top,Math.pow(cl((lt-HIT+.13)/.12),2.2));else if(lt>=HIT+.14)y=lerp(top,REST.y,out((lt-HIT-.14)/.8));
+ const bob=Math.sin(t/DUR*Math.PI*2*4)*.05*(1-a);
+ st.position.set(lerp(REST.x,tx,a),y+bob*0+Math.sin(Math.PI*cl(a))*(M?.3:.9),lerp(REST.z,tz,a));st.rotation.set(0,s*a+lerp(M?-.35:.3,.07,a),0);
+ st.scale.setScalar(lerp(SCL,1,a));R.render(sc,cam)};
+seek(+(new URLSearchParams(location.search).get('t')||0));window.ready=true;
+</script>
