@@ -1,0 +1,1922 @@
+[
+{
+"repo": "Profile",
+"heading": "internship intern",
+"text": "Four internships: FOLIOX (San Francisco), the Alliance of Bioversity & CIAT (Italy), Courser Park Advisors (Bengaluru) and Deakin University (Australia).",
+"url": "https://github.com/PAWANPAHUNE",
+"x": 0.7587,
+"y": 0.4193
+},
+{
+"repo": "Profile",
+"heading": "airothon hackathon finbuzz finbuzz.ai finance trading stock award competition prize",
+"text": "Won two hackathons. FinBuzz.AI won AiroThon 2025, first of 231 teams. It is trading research by 5+ agents and 15+ MCP tools.",
+"url": "https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project",
+"x": 0.7969,
+"y": 0.4052
+},
+{
+"repo": "Profile",
+"heading": "controlplane controlplane.ai guardrail hallucination security safety governance production rag agent evaluation best strongest main testing test ci injection attack knowledge graph",
+"text": "ControlPlane.ai audits every answer of a language model. It is live, with guardrails, 5 knowledge bases, 84,128 passages, hallucination and safety audits, and 60+ automated tests.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.8885,
+"y": 0.5487
+},
+{
+"repo": "Profile",
+"heading": "iit kharagpur degree mechanical student education university college study graduate",
+"text": "Fourth-year dual-degree student at IIT Kharagpur: Mechanical Engineering with a micro-specialisation in AI, graduating in 2028.",
+"url": "https://github.com/PAWANPAHUNE",
+"x": 0.7901,
+"y": 0.4264
+},
+{
+"repo": "Profile",
+"heading": "foliox fuel dispatch tank logistics supply chain optimization forecasting",
+"text": "At FOLIOX in San Francisco, as an AI Researcher Intern, designed the agents that decide which truck refills which fuel tank, for 360 tanks at 130 sites, with LightGBM, OR-Tools and LangGraph.",
+"url": "https://github.com/PAWANPAHUNE",
+"x": 0.7377,
+"y": 0.4092
+},
+{
+"repo": "Profile",
+"heading": "bioversity ciat microbial microbe crop biology agriculture soil",
+"text": "At the Alliance of Bioversity & CIAT in Italy, as a Data Science Intern, trained an XGBoost crop classifier on 2,944+ microbial taxa. It reached 93.2% accuracy in stratified 5-fold cross-validation.",
+"url": "https://github.com/PAWANPAHUNE/AI-Metagenomic-Pipeline-CIAT-Intern-",
+"x": 0.3767,
+"y": 0.4728
+},
+{
+"repo": "Profile",
+"heading": "courser equity ragas faithfulness finance financial investment rag retrieval mcp",
+"text": "At Courser Park Advisors in Bengaluru, as an AI Engineering Intern, built 10+ MCP tools and a hybrid RAG system for equity research on 700+ firms. It scored 0.91 faithfulness on RAGAS and cut manual work by 40%.",
+"url": "https://github.com/PAWANPAHUNE",
+"x": 0.7774,
+"y": 0.4369
+},
+{
+"repo": "Profile",
+"heading": "deakin quantum qubit backorder computing",
+"text": "At Deakin University in Australia, as a Project Intern, predicted supply-chain backorders with a 3-qubit quantum model on 14,000 samples.",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.3107,
+"y": 0.3783
+},
+{
+"repo": "Profile",
+"heading": "esg techfest bombay hackathon award competition prize",
+"text": "Took first place in the ESG challenge at Techfest, IIT Bombay, in 2024.",
+"url": "https://github.com/PAWANPAHUNE",
+"x": 0.8258,
+"y": 0.4143
+},
+{
+"repo": "Profile",
+"heading": "diffusion nanovlm vlm vision-language image generation generative computer vision",
+"text": "Wrote a 5M-parameter vision-language model, NanoVLM, and a text-to-image stable diffusion model from scratch in PyTorch.",
+"url": "https://github.com/PAWANPAHUNE/VLM-Diffusion-From-Scratch",
+"x": 0.2992,
+"y": 0.6744
+},
+{
+"repo": "Profile",
+"heading": "speech speech-to-text audio voice transcription",
+"text": "Wrote a speech-to-text Transformer model from scratch in PyTorch: raw audio to text characters, with 6 attention layers.",
+"url": "https://github.com/PAWANPAHUNE/Speech-to-Text-Transformers-From-Scratch",
+"x": 0.281,
+"y": 0.6827
+},
+{
+"repo": "Profile",
+"heading": "azure compliance",
+"text": "Built an Azure compliance engine that checks video transcripts and on-screen text against regulations.",
+"url": "https://github.com/PAWANPAHUNE/Azure-Compliance-Ingestion-Engine",
+"x": 0.9847,
+"y": 0.9489
+},
+{
+"repo": "Profile",
+"heading": "medical cancer tumour tumor dice healthcare radiology hospital scan x-ray medicine biomedical mlops docker mlflow",
+"text": "Built a medical imaging pipeline that classifies chest cancer, with 93% validation accuracy, and outlines tumours, with 0.93 Dice.",
+"url": "https://github.com/PAWANPAHUNE/End-to-End-Deep-Learning-Project-Multi-Label-Classification-Image-Segmentation-",
+"x": 0.435,
+"y": 0.523
+},
+{
+"repo": "Profile",
+"heading": "arxiv paper airflow docker opensearch ollama langfuse",
+"text": "Built an arXiv paper curator that collects new papers and answers questions about them.",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.529,
+"y": 0.6201
+},
+{
+"repo": "Profile",
+"heading": "weather truck routing route logistics",
+"text": "Built a weather-aware truck routing app that compares up to 3 routes by the forecast. It is live, in React and Django.",
+"url": "https://github.com/PAWANPAHUNE/weather-aware-truck-routing",
+"x": 0.4974,
+"y": 0.1808
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "Every answer is audited before you see it.",
+"text": "A governance layer for LLM applications. Each question passes guardrails, a semantic cache, a router across five knowledge bases and hybrid retrieval. The answer is then checked by two audits running in parallel, one for hallucination and one for safety and compliance, and comes back stamped with a verdict and the evidence behind it.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.8933,
+"y": 0.5683
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "Every answer is audited before you see it.",
+"text": "Launch video with sound · Tutorials · How it works · Architecture · Deploy your own",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.8437,
+"y": 0.4935
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "Why it exists",
+"text": "Putting a language model in front of customers or employees means four things can go wrong on every single request: someone tries a prompt injection, the model hallucinates, the answer is harmful or non-compliant, or all the checks make it too slow to use. Most stacks pick one or two of those to care about.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.868,
+"y": 0.5614
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "Why it exists",
+"text": "ControlPlane checks all four on every request and still answers in a few seconds. It treats governance as a graph instead of a checklist: cheap deterministic checks run first, the two expensive audits run side by side, and an LLM is only called when it can change the outcome.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.8783,
+"y": 0.5407
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "Four verdicts",
+"text": "Every answer arrives with one of these stamps, plus the scores and sources that produced it.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.8831,
+"y": 0.5162
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "Four verdicts",
+"text": "Verdict: Safe, When you see it: Grounded in the retrieved sources and clean on toxicity and compliance. Also shown as SAFE (CACHED) when a near-identical question was already answered.. Verdict: Edit, self-reflection, When you see it: The first draft wasn't supported by the sources. The agent rewrote its search, answered again, and shows you both the original and the revision..",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.8647,
+"y": 0.5711
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "Four verdicts",
+"text": "Verdict: Human in the loop, When you see it: The question is too vague to answer safely. The pipeline pauses, asks for the one missing detail, then re-runs from the top with your reply.. Verdict: Block, When you see it: A prompt-injection attempt, or a harmful request. Harmful answers come with the exact rules they would break, such as EU AI Act Article 5 or NIST AI RMF clauses..",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.9018,
+"y": 0.5371
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "Try it",
+"text": "Open controlplane-ai-gold.vercel.app. Sign in with Google, or with any e-mail address using a one-time 6-digit code. Ask about refunds, HR policy, Azure App Service, a product team's design meetings, or content safety. The sidebar has 73 demo prompts, each labelled with the behaviour it shows.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.7875,
+"y": 0.5193
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "Try it",
+"text": "Your conversations are private to your account and saved between visits. The pipeline runs on a free Hugging Face Space that sleeps when idle, so the very first visit after a quiet period shows a short \"waking the engine\" screen.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.8713,
+"y": 0.4978
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "See it in action",
+"text": "Real recordings of the running app. Click any clip for the full-quality video.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.85,
+"y": 0.485
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "See it in action",
+"text": "Ask a question and watch the audit. The signal path lights up as the question passes each stage, the answer streams in, and the verdict lands with its evidence.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.8969,
+"y": 0.5082
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "See it in action",
+"text": "Sign in. Google, or any e-mail address with a one-time code. Five knowledge bases, one router. HR policy, Azure docs and meeting transcripts, each routed automatically. Guardrails. Injection attempts are blocked before any model sees them. Personal data is masked and the question still gets answered. Harmful requests. Refused with the clauses they would violate, while genuine moderation questions get a clear answer.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.7812,
+"y": 0.5575
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "See it in action",
+"text": "Self-reflection. An ungrounded draft is caught, the search is rewritten, and the improved answer is delivered as EDIT. Human in the loop. Vague questions pause for one missing detail, then the whole pipeline runs again. Semantic cache. The same question in different words is answered instantly, with no model call. Inside every answer.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.9145,
+"y": 0.5549
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "See it in action",
+"text": "Latency per stage, hallucination and drift gauges, the graph path, and every ranked passage. Private history. Conversations are saved to your account. Another account sees none of them. The dashboard. Total latency, route, model, cost, and per-node timings for the last question.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.8604,
+"y": 0.5136
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "The pipeline",
+"text": "One LangGraph state machine handles every question. The cheap checks gate the expensive ones, and the two audits run concurrently.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.9119,
+"y": 0.5331
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "The pipeline",
+"text": "Exactly one retry and one clarification round are allowed per question, enforced by counters in the graph state. A clarification goes back to the guardrails, so the enriched question is re-checked, re-routed and can even land in a different knowledge base.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.9082,
+"y": 0.5462
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "How the pieces are hosted",
+"text": "Everything runs on free tiers. The website and the pipeline are separate deployments, and the browser streams answers straight from the pipeline so no serverless timeout applies.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.8747,
+"y": 0.4509
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "One question, end to end",
+"text": "The user ID only ever comes from the signed token, never from the request body. Every database query, cache lookup and paused clarification is scoped to that ID, so one account can never read or resume another account's work.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.7997,
+"y": 0.5515
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "What's inside",
+"text": "Guardrails, What it does: 20+ injection and jailbreak patterns plus embedding similarity to known attacks. Masks e-mail, phone, card (Luhn-checked), SSN, Aadhaar, IP and passport numbers., LLM call: No, Typical time: ~30 ms. Semantic cache, What it does: MiniLM embeddings with a cosine threshold, kept separately for every account., LLM call: No, Typical time: ~10 ms.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.8216,
+"y": 0.586
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "What's inside",
+"text": "Router, What it does: Keyword fast path, then an LLM tool call, then embedding similarity to each knowledge base's own content., LLM call: Sometimes, Typical time: 0 to 1.2 s. Hybrid retrieval, What it does: FAISS vector search and BM25 run in parallel and are fused with Reciprocal Rank Fusion., LLM call: No, Typical time: 0.4 to 1 s.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.8372,
+"y": 0.5767
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "What's inside",
+"text": "Answer, What it does: Grounded in the fused passages, streamed token by token, with citations., LLM call: Yes, Typical time: 1 to 2.5 s. Performance audit, What it does: RAGAS faithfulness and relevancy, a pre-trained 12-feature XGBoost hallucination classifier, spaCy entity drift., LLM call: Yes, judge, Typical time: 1.5 to 3.5 s.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.8571,
+"y": 0.5819
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "What's inside",
+"text": "Responsibility audit, What it does: Detoxify, toxic-bert and RoBERTa toxicity models, plus vector, BM25 and knowledge-graph retrieval over EU AI Act, NIST AI RMF, UN, UNESCO, EEOC and DSA texts., LLM call: Only if unsafe, Typical time: 1.5 to 3.5 s. Decision, What it does: Safety-biased priority: harmful beats everything, then hallucination retry, then clarification., LLM call: No, Typical time: ~5 ms.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.8404,
+"y": 0.5435
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "What's inside",
+"text": "On warm infrastructure a normal question typically returns in 3 to 6 seconds, both audits included, because the audits run side by side rather than one after the other. Full details for every node, model and setting are in docs/ARCHITECTURE.md.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.886,
+"y": 0.5258
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "The five knowledge bases",
+"text": "Customer Support, Built from: The Bitext customer-support dataset: refunds, orders, payments, accounts. HR Policy (KESPL), Built from: A company HR handbook: leave, attendance, travel allowance, notice periods. Azure App Service Docs, Built from: 173 Microsoft App Service documentation pages. Decision Support (Meetings), Built from: AMI meeting transcripts of a product team designing a remote control.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.8185,
+"y": 0.5295
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "The five knowledge bases",
+"text": "Toxicity / Content-Safety KB, Built from: About 9,900 annotated toxic-speech examples with target group and framing labels.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.8288,
+"y": 0.5641
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "Credits",
+"text": "Built by Team To-Be-Winners for the Accenture AI Innovation Challenge 2026.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.8467,
+"y": 0.488
+},
+{
+"repo": "ControlPlane.ai",
+"heading": "Credits",
+"text": "Knowledge-base sources: the Bitext customer-support dataset, the AMI Meeting Corpus, Microsoft's Azure App Service documentation, and the public EU AI Act, NIST AI RMF, UN, UNESCO, EEOC, Council of Europe and Digital Services Act texts.",
+"url": "https://github.com/PAWANPAHUNE/ControlPlane_AI",
+"x": 0.8068,
+"y": 0.5108
+},
+{
+"repo": "FinBuzz.AI",
+"heading": "FINBUZZ.AI",
+"text": "An intelligent financial analysis and insights platform powered by AI, now featuring Autonomous AI Trading Agent capabilities",
+"url": "https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project",
+"x": 0.7561,
+"y": 0.3892
+},
+{
+"repo": "FinBuzz.AI",
+"heading": "Overview",
+"text": "FINBUZZ.AI is a comprehensive financial analysis platform that leverages artificial intelligence to provide insights, analytics, and intelligent financial recommendations. The platform now features an advanced AI Trading Agent that can autonomously execute trading strategies using Microsoft AutoGen framework with real-time market data analysis.",
+"url": "https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project",
+"x": 0.7622,
+"y": 0.3173
+},
+{
+"repo": "FinBuzz.AI",
+"heading": "What's New",
+"text": "Autonomous AI Trading Agent: Fully automated trading with Microsoft AutoGen Real-time Market Analysis: Live 1-minute candlestick data processing Intelligent Decision Making: AI-powered BUY/SELL/HOLD decisions Advanced Technical Analysis: Volume spikes, momentum, and trend analysis Learning System: Adapts strategy based on trading performance Multiple Speed Modes: Fast simulation and real-time trading modes",
+"url": "https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project",
+"x": 0.7409,
+"y": 0.3755
+},
+{
+"repo": "FinBuzz.AI",
+"heading": "Core Capabilities",
+"text": "Autonomous Trading: AI agent makes independent trading decisions Risk Management: Intelligent position sizing and stop-loss mechanisms Technical Analysis: Real-time calculation of SMA, momentum, and volume indicators Performance Tracking: Comprehensive P&L analysis and win rate optimization Market Adaptation: Learning system that improves strategy over time",
+"url": "https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project",
+"x": 0.7345,
+"y": 0.3638
+},
+{
+"repo": "FinBuzz.AI",
+"heading": "Windows",
+"text": "Visit: Download the Python 3.12.x Windows installer Run installer and CHECK \"Add Python 3.12 to PATH\" Complete the installation",
+"url": "https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project",
+"x": 0.8315,
+"y": 0.3319
+},
+{
+"repo": "FinBuzz.AI",
+"heading": "Windows:",
+"text": "Option 2: Manual Installation Visit: Download the Windows ZIP installer Extract to a folder (e.g., C:\\espeak) Add the espeak binary folder to your system PATH",
+"url": "https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project",
+"x": 0.8532,
+"y": 0.3703
+},
+{
+"repo": "FinBuzz.AI",
+"heading": "Original FINBUZZ.AI Platform",
+"text": "Access the application: Open your web browser Navigate to: The FINBUZZ.AI interface should load",
+"url": "https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project",
+"x": 0.8094,
+"y": 0.3198
+},
+{
+"repo": "FinBuzz.AI",
+"heading": "AI Trading Agent",
+"text": "Access the AI Trading Agent: Open your web browser Navigate to: You'll see the AI-Powered Autonomous Trading Agent interface",
+"url": "https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project",
+"x": 0.7526,
+"y": 0.3522
+},
+{
+"repo": "FinBuzz.AI",
+"heading": "Core FINBUZZ.AI Features",
+"text": "AI-Powered Analysis: Advanced financial insights using machine learning Multi-Tab Interface: Organized analysis across different modules Real-time Data Processing: Live financial data analysis Audio Feedback: Text-to-speech capabilities for accessibility Responsive Design: Works on desktop and mobile devices Secure Data Handling: Privacy-focused user data management",
+"url": "https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project",
+"x": 0.7654,
+"y": 0.3943
+},
+{
+"repo": "FinBuzz.AI",
+"heading": "Decision Making Engine",
+"text": "Technical Analysis: SMA (5, 10, 20), momentum, volume spikes Pattern Recognition: Learning from successful and failed trades Risk Assessment: Dynamic position sizing based on market conditions Performance Adaptation: Strategy adjusts based on win/loss rates",
+"url": "https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project",
+"x": 0.721,
+"y": 0.381
+},
+{
+"repo": "FinBuzz.AI",
+"heading": "Learning & Adaptation",
+"text": "Performance Tracking: Win rate, average P&L, best/worst trades Pattern Memory: Remembers successful setups and market conditions Adaptive Sizing: More aggressive when performing well, conservative when struggling Market Context: Time-of-day patterns and volume analysis",
+"url": "https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project",
+"x": 0.7278,
+"y": 0.3672
+},
+{
+"repo": "FinBuzz.AI",
+"heading": "Dark Theme Design",
+"text": "JetBrains Mono Font: Professional coding aesthetic Neon Green Accents: High-contrast visibility Real-time Charts: Plotly-powered candlestick visualization Responsive Layout: Works on all screen sizes",
+"url": "https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project",
+"x": 0.7839,
+"y": 0.3865
+},
+{
+"repo": "FinBuzz.AI",
+"heading": "Interactive Elements",
+"text": "Live Trading Markers: BUY/SELL signals on charts Hover Details: Comprehensive trade information Auto-refresh: Real-time updates without page reload Performance Metrics: Live P&L and win rate tracking",
+"url": "https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project",
+"x": 0.7315,
+"y": 0.3117
+},
+{
+"repo": "FinBuzz.AI",
+"heading": "\"python3.12 command not found\"",
+"text": "Solution: Python 3.12 is not installed or not in PATH Follow the Python 3.12 installation guide above On Windows, ensure \"Add to PATH\" was checked during installation",
+"url": "https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project",
+"x": 0.8158,
+"y": 0.329
+},
+{
+"repo": "FinBuzz.AI",
+"heading": "\"espeak not found\"",
+"text": "Solution: System dependencies not installed Follow the system dependencies installation for your OS",
+"url": "https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project",
+"x": 0.8346,
+"y": 0.3582
+},
+{
+"repo": "FinBuzz.AI",
+"heading": "\"No data returned for ticker\"",
+"text": "Solution: Market data issues Ensure you're using valid NSE ticker format (e.g., HUDCO.NS) Check internet connection for yfinance data download Try different ticker symbols",
+"url": "https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project",
+"x": 0.7943,
+"y": 0.3261
+},
+{
+"repo": "FinBuzz.AI",
+"heading": "\"AI Agent not making trades\"",
+"text": "Solution: API key or model issues Check .env file for valid API keys Verify USE_LLM=true in environment Agent will use fallback strategy without API keys",
+"url": "https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project",
+"x": 0.7694,
+"y": 0.3611
+},
+{
+"repo": "FinBuzz.AI",
+"heading": "System Requirements",
+"text": "Memory Usage: Original platform: 500MB-1GB RAM AI Trading Agent: 1-2GB RAM (more with AI models) Startup Time: First launch: 30-60 seconds to load AI models Subsequent launches: 15-30 seconds Browser Compatibility: Chrome, Firefox, Safari, and Edge supported Data Processing: Large datasets may require additional memory",
+"url": "https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project",
+"x": 0.7734,
+"y": 0.3401
+},
+{
+"repo": "FinBuzz.AI",
+"heading": "Optimization Tips",
+"text": "Fast Mode: Use \"Fast (1min per bar)\" for quick backtesting Real-time Mode: Use \"Real-time (5m)\" for live market simulation API Usage: OpenAI GPT-4 provides best trading decisions Memory Management: Close unused browser tabs during trading Network: Stable internet connection required for real-time data",
+"url": "https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project",
+"x": 0.7242,
+"y": 0.3462
+},
+{
+"repo": "FinBuzz.AI",
+"heading": "Additional Terms",
+"text": "Attribution: Include copyright notice in distributions Trading Risk: Use trading features at your own risk API Costs: User responsible for third-party API costs (OpenAI/Gemini) Market Data: Comply with data provider terms of service",
+"url": "https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project",
+"x": 0.7452,
+"y": 0.3046
+},
+{
+"repo": "FinBuzz.AI",
+"heading": "What's Next?",
+"text": "Multi-Asset Trading: Support for multiple NSE stocks Options Trading: AI agent for options strategies Portfolio Optimization: AI-powered portfolio allocation Social Trading: Share and copy successful strategies Mobile App: Native iOS/Android applications",
+"url": "https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project",
+"x": 0.749,
+"y": 0.4018
+},
+{
+"repo": "FinBuzz.AI",
+"heading": "What's Next?",
+"text": "Powered by Microsoft AutoGen • OpenAI GPT-4 • Google Gemini • Python 3.12",
+"url": "https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project",
+"x": 0.8028,
+"y": 0.3918
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Project Overview",
+"text": "This project explores the application of Quantum Machine Learning (QML) and Quantum Neural Network (QNN) architectures in the field of supply chain management, with a specific focus on predicting backorders in e-commerce and logistics systems. The model is built using Qiskit and Pennylane, leveraging quantum computing principles to address a traditionally data-intensive problem.",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.333,
+"y": 0.3143
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Project Overview",
+"text": "While classical machine learning models are often computationally expensive when handling large, high-dimensional datasets, QML offers a compelling alternative due to its theoretical efficiency in processing complex data.",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.2967,
+"y": 0.3224
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Project Overview",
+"text": "However, instead of aiming to prove QML as universally superior, this project demonstrates that even basic quantum algorithms, executed on local CPU-based machines with small datasets, can produce competitive and meaningful results compared to classical approaches.",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.2689,
+"y": 0.3434
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Project Overview",
+"text": "The goal is to highlight the practical potential of QML in constrained environments, showing that valuable insights and performance can still be achieved without access to full-scale quantum hardware—offering a glimpse into the scalable future of quantum-enhanced supply chain solutions.",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.2538,
+"y": 0.3549
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Dataset Information",
+"text": "Training Dataset: 10,000 samples Testing Dataset: 4,000 samples Features: 3 top selected features for optimal quantum circuit performance Target: Binary classification (backorder prediction) Data Balance: Balanced dataset with equal class distribution",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.3135,
+"y": 0.2868
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Variational Quantum Classifier (VQC)",
+"text": "Implementation: VQC_2.ipynb Feature Map: Pauli and ZZ feature maps Ansatz: RealAmplitudes with configurable repetitions Entanglement: Linear, Full, and Circular topologies Optimizer: L-BFGS-B with early stopping",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.3397,
+"y": 0.2699
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Quantum Neural Network Classifier (QNNC)",
+"text": "Implementation: QNNC_MODEL_1.ipynb Architecture: Hybrid quantum-classical neural network Quantum Layers: Parameterized quantum circuits Classical Layers: Dense neural network layers Training: Gradient-based optimization",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.3362,
+"y": 0.2779
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Ensemble Methods",
+"text": "CatBoost: Gradient boosting with categorical features LightGBM: Fast gradient boosting framework XGBoost: Extreme gradient boosting Random Forest: Ensemble of decision trees",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.3435,
+"y": 0.2985
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Traditional ML",
+"text": "Support Vector Machine (SVM): Kernel-based classification K-Nearest Neighbors (KNN): Instance-based learning Decision Tree: Rule-based classification Artificial Neural Network (ANN): Multi-layer perceptron",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.3472,
+"y": 0.2899
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Classical Models Performance",
+"text": "ANN, Test Accuracy: 0.8155, F1 Score: 0.8112, ROC AUC: 0.8762, Precision: 0.8385, Recall: 0.7850. XGBoost, Test Accuracy: 0.8135, F1 Score: 0.8111, ROC AUC: 0.8737, Precision: 0.8206, Recall: 0.8020. LightGBM, Test Accuracy: 0.8125, F1 Score: 0.8080, ROC AUC: 0.8740, Precision: 0.8283, Recall: 0.7889. CatBoost, Test Accuracy: 0.8117, F1 Score: 0.8046, ROC AUC: 0.8740, Precision: 0.8365, Recall: 0.7750.",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.2237,
+"y": 0.2485
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Classical Models Performance",
+"text": "SVM, Test Accuracy: 0.8080, F1 Score: 0.8050, ROC AUC: 0.8678, Precision: 0.8179, Recall: 0.7925. Decision Tree, Test Accuracy: 0.8010, F1 Score: 0.7937, ROC AUC: 0.8606, Precision: 0.8241, Recall: 0.7655. KNN, Test Accuracy: 0.8007, F1 Score: 0.7881, ROC AUC: 0.8428, Precision: 0.8365, Recall: 0.7441. Random Forest, Test Accuracy: 0.7955, F1 Score: 0.7860, ROC AUC: 0.8543, Precision: 0.8244, Recall: 0.7510.",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.2478,
+"y": 0.2513
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Variational Quantum Classifier (VQC) Results",
+"text": "Linear, Test Accuracy: 0.6770, F1 Score: 0.6822, Precision: 0.6713, Recall: 0.6935, Training Runs: 10 runs avg. Full, Test Accuracy: 0.5867, F1 Score: 0.5871, Precision: 0.5866, Recall: 0.5875, Training Runs: 3 runs avg. Circular, Test Accuracy: 0.5867, F1 Score: 0.5871, Precision: 0.5866, Recall: 0.5875, Training Runs: 3 runs avg.",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.3076,
+"y": 0.2571
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Quantum Neural Network Classifier (QNNC) Results",
+"text": "Linear Entanglement, Test Accuracy: 0.5695, F1 Score: 0.6192, Precision: 0.5551, Recall: 0.7000. Full Entanglement, Test Accuracy: 0.7763, F1 Score: 0.7578, Precision: 0.8260, Recall: 0.7000. Circular Entanglement, Test Accuracy: 0.6845, F1 Score: 0.6357, Precision: 0.7520, Recall: 0.5505.",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.3022,
+"y": 0.2747
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Classical Models Excellence",
+"text": "Artificial Neural Network leads with 81.55% accuracy Ensemble methods (XGBoost, LightGBM, CatBoost) show consistent 81%+ performance High precision-recall balance across top performers Robust ROC AUC scores exceeding 0.87 for top models",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.2512,
+"y": 0.2641
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Entanglement Impact Analysis",
+"text": "Linear entanglement consistently outperforms in VQC Full entanglement excels in hybrid QNNC architecture Circular entanglement shows mixed results across quantum models",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.2633,
+"y": 0.3079
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Training Convergence",
+"text": "Classical Models: 5-50 iterations to convergence VQC Models: 10-30 iterations with L-BFGS-B optimizer QNNC Models: Variable convergence based on hybrid architecture",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.2753,
+"y": 0.295
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Supply Chain Benefits",
+"text": "Inventory Optimization: Reduce overstock and stockouts Cost Reduction: Minimize backorder-related losses Customer Satisfaction: Improve order fulfillment rates Demand Forecasting: Enhanced prediction accuracy",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.3165,
+"y": 0.3491
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Quantum Advantage Scenarios",
+"text": "Large-scale datasets: Exponential quantum speedup potential Complex feature interactions: Quantum entanglement modeling Real-time processing: Quantum parallelism benefits Hybrid optimization: Best of both classical and quantum worlds",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.2871,
+"y": 0.3728
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Key Findings",
+"text": "Quantum competitiveness: QML models achieve meaningful performance on constrained hardware Entanglement significance: Linear entanglement optimal for VQC, Full for QNNC Hybrid potential: Quantum-classical fusion approaches classical performance Scalability insights: Small-scale quantum success indicates larger-scale promise",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.2269,
+"y": 0.3372
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Academic Impact",
+"text": "Practical QML demonstration on real business problems Benchmarking framework for quantum vs classical comparison Supply chain QML pioneering research Resource-constrained quantum computing effectiveness proof",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.2663,
+"y": 0.3839
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Classical Models Detailed Performance",
+"text": "ANN, Accuracy: 0.8155, F1: 0.8112, ROC AUC: 0.8762, Precision: 0.8385, Recall: 0.7850, True Pos: 1585, True Neg: 1677, False Pos: 323, False Neg: 415. XGBoost, Accuracy: 0.8135, F1: 0.8111, ROC AUC: 0.8737, Precision: 0.8206, Recall: 0.8020, True Pos: 1602, True Neg: 1652, False Pos: 348, False Neg: 398.",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.2296,
+"y": 0.2614
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Classical Models Detailed Performance",
+"text": "LightGBM, Accuracy: 0.8125, F1: 0.8080, ROC AUC: 0.8740, Precision: 0.8283, Recall: 0.7889, True Pos: 1578, True Neg: 1672, False Pos: 328, False Neg: 422. CatBoost, Accuracy: 0.8117, F1: 0.8046, ROC AUC: 0.8740, Precision: 0.8365, Recall: 0.7750, True Pos: 1550, True Neg: 1697, False Pos: 303, False Neg: 450.",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.2211,
+"y": 0.2672
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Quantum Models Training History",
+"text": "VQC, Configuration: Linear, FMR=1, AR=1, Iterations: 17-30, Final Loss: 0.9496, Convergence: Converged. VQC, Configuration: Full, FMR=1, AR=1, Iterations: 13-15, Final Loss: 0.9496, Convergence: Converged. VQC, Configuration: Circular, FMR=1, AR=1, Iterations: 12-16, Final Loss: 0.9495, Convergence: Converged. QNNC, Configuration: Linear, Iterations: Variable, Final Loss: , Convergence: Converged.",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.2836,
+"y": 0.2835
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Quantum Models Training History",
+"text": "QNNC, Configuration: Full, Iterations: Variable, Final Loss: , Convergence: Converged. QNNC, Configuration: Circular, Iterations: Variable, Final Loss: , Convergence: Converged.",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.2727,
+"y": 0.2925
+},
+{
+"repo": "Quantum supply chain",
+"heading": "Quantum Models Training History",
+"text": "This project demonstrates the practical viability of quantum machine learning in supply chain optimization, bridging the gap between theoretical quantum advantage and real-world business applications.",
+"url": "https://github.com/PAWANPAHUNE/QML_For_Supply_Chain_Management",
+"x": 0.3232,
+"y": 0.3345
+},
+{
+"repo": "arXiv curator",
+"heading": "Overview",
+"text": "ArXiv Paper Curator is an end-to-end Agentic RAG platform designed for academic research. The system automatically ingests papers from arXiv, extracts and indexes document content, performs hybrid retrieval, and generates grounded answers using local LLMs.",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.5583,
+"y": 0.599
+},
+{
+"repo": "arXiv curator",
+"heading": "Overview",
+"text": "Automated paper ingestion BM25 retrieval Hybrid search LangGraph agents Query rewriting Document grading Redis caching Langfuse monitoring Telegram bot integration",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.5787,
+"y": 0.5923
+},
+{
+"repo": "arXiv curator",
+"heading": "System Architecture Evolution",
+"text": "Complete architecture showing Telegram bot integration with the agentic RAG system",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.538,
+"y": 0.589
+},
+{
+"repo": "arXiv curator",
+"heading": "LangGraph Agentic RAG Workflow",
+"text": "Detailed LangGraph workflow showing decision nodes, document grading, and adaptive retrieval",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.5834,
+"y": 0.5953
+},
+{
+"repo": "arXiv curator",
+"heading": "Access Your Services",
+"text": "API Documentation, URL: , Purpose: Interactive API testing. Gradio RAG Interface, URL: , Purpose: User-friendly chat interface. Langfuse Dashboard, URL: , Purpose: RAG pipeline monitoring & tracing. Airflow Dashboard, URL: , Purpose: Workflow management. OpenSearch Dashboards, URL: , Purpose: Hybrid search engine UI.",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.4917,
+"y": 0.6276
+},
+{
+"repo": "arXiv curator",
+"heading": "Architecture Overview",
+"text": "Infrastructure Components: FastAPI: REST endpoints with async support (Port 8000) PostgreSQL 16: Paper metadata storage (Port 5432) OpenSearch 2.19: Search engine with dashboards (Ports 9200, 5601) Apache Airflow 3.0: Workflow orchestration (Port 8080) Ollama: Local LLM server (Port 11434)",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.512,
+"y": 0.6369
+},
+{
+"repo": "arXiv curator",
+"heading": "Objectives",
+"text": "arXiv API integration with rate limiting and retry logic Scientific PDF parsing using Docling Automated data ingestion pipelines with Apache Airflow Metadata extraction and storage workflows Complete paper processing from API to database",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.5717,
+"y": 0.6512
+},
+{
+"repo": "arXiv curator",
+"heading": "Architecture Overview",
+"text": "Data Pipeline Components: MetadataFetcher: Main orchestrator coordinating the entire pipeline ArxivClient: Rate-limited paper fetching with retry logic PDFParserService: Docling-powered scientific document processing Airflow DAGs: Automated daily paper ingestion workflows PostgreSQL Storage: Structured paper metadata and content ---",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.5551,
+"y": 0.6435
+},
+{
+"repo": "arXiv curator",
+"heading": "Objectives",
+"text": "Why keyword search is essential for RAG systems (foundation first approach) OpenSearch index management, mappings, and search optimization BM25 algorithm and the math behind effective keyword search Query DSL for building complex search queries with filters and boosting Search analytics for measuring relevance and performance Production patterns used by real companies",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.5618,
+"y": 0.6174
+},
+{
+"repo": "arXiv curator",
+"heading": "Architecture Overview",
+"text": "Search Infrastructure Components: OpenSearch Service: src/services/opensearch/ - Professional search service implementation Search API: src/routers/search.py - Search API endpoints with BM25 scoring Quality Metrics: Precision, recall, and relevance scoring",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.5341,
+"y": 0.6141
+},
+{
+"repo": "arXiv curator",
+"heading": "Objectives",
+"text": "Section-based chunking with intelligent document segmentation Production embeddings with Jina AI integration and fallback strategies Hybrid search mastery using RRF fusion for keyword + semantic retrieval Unified API design with single endpoint supporting multiple search modes Performance analysis and trade-offs between search approaches",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.5749,
+"y": 0.6108
+},
+{
+"repo": "arXiv curator",
+"heading": "Architecture Overview",
+"text": "Hybrid Search Infrastructure Components: Text Chunker: src/services/indexing/text_chunker.py - Section-aware chunking with overlap strategies Embeddings Service: src/services/embeddings/ - Production embedding pipeline with Jina AI Hybrid Search API: src/routers/hybrid_search.py - Unified search API supporting all modes ---",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.552,
+"y": 0.6032
+},
+{
+"repo": "arXiv curator",
+"heading": "Complete RAG Pipeline with LLM Integration",
+"text": "Building on Week 4 hybrid search: Add the LLM layer that turns search into intelligent conversation.",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.547,
+"y": 0.5792
+},
+{
+"repo": "arXiv curator",
+"heading": "Objectives",
+"text": "Local LLM integration with Ollama for complete data privacy Performance optimization with 80% prompt reduction (6x speed improvement) Streaming implementation using Server-Sent Events for real-time responses Dual API design with standard and streaming endpoints Interactive Gradio interface with advanced parameter controls",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.4843,
+"y": 0.6601
+},
+{
+"repo": "arXiv curator",
+"heading": "Architecture Overview",
+"text": "Complete RAG Infrastructure Components: RAG Endpoints: src/routers/ask.py - Dual endpoints (/api/v1/ask + /api/v1/stream) Ollama Service: src/services/ollama/ - LLM client with optimized prompts System Prompt: src/services/ollama/prompts/rag_system.txt - Optimized for academic papers Gradio Interface: src/gradio_app.py - Interactive web UI with streaming support Launcher Script: gradio_launcher.py - Easy-launch script (runs on port 7861)",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.5,
+"y": 0.6314
+},
+{
+"repo": "arXiv curator",
+"heading": "Objectives",
+"text": "Langfuse integration for end-to-end RAG pipeline tracing Redis caching strategy with intelligent cache keys and TTL management Performance monitoring with real-time dashboards for latency and costs Production patterns for observability and optimization Cost analysis and LLM usage optimization (150-400x speedup with caching)",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.5151,
+"y": 0.6693
+},
+{
+"repo": "arXiv curator",
+"heading": "Architecture Overview",
+"text": "Production Infrastructure Components: Langfuse Service: src/services/langfuse/ - Complete tracing integration with RAG-specific metrics Cache Service: src/services/cache/ - Redis client with exact-match caching and graceful fallback Updated Endpoints: src/routers/ask.py - Integrated tracing and caching middleware Docker Config: docker-compose.yml - Added Redis service and Langfuse local instance",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.5065,
+"y": 0.6543
+},
+{
+"repo": "arXiv curator",
+"heading": "Objectives",
+"text": "LangGraph workflows for state-based agent orchestration with decision nodes Guardrail implementation for query validation and domain boundary detection Document grading with semantic relevance evaluation Query rewriting for automatic query refinement and better retrieval Adaptive retrieval with multi-attempt retrieval and intelligent fallback Telegram bot integration with async operations and error handling Reasoning transparency by exposing agent decision-making process",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.569,
+"y": 0.5737
+},
+{
+"repo": "arXiv curator",
+"heading": "Architecture Overview",
+"text": "Agentic RAG Infrastructure Components: Agent Nodes: src/services/agents/nodes/ - Guardrail, retrieve, grade, rewrite, and generate nodes Workflow Orchestration: src/services/agents/agentic_rag.py - LangGraph workflow coordination Telegram Bot: src/services/telegram/ - Command handlers and message processing Agentic Endpoint: src/routers/agentic_ask.py - Agentic RAG API endpoint ---",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.5181,
+"y": 0.6063
+},
+{
+"repo": "arXiv curator",
+"heading": "Configuration",
+"text": "Key Variables: JINA_API_KEY - Required for Week 4+ (hybrid search with embeddings) TELEGRAMBOT_TOKEN - Required for Week 7 (Telegram bot integration) LANGFUSEPUBLIC_KEY & LANGFUSESECRET_KEY - Optional for Week 6 (monitoring)",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.5861,
+"y": 0.6249
+},
+{
+"repo": "arXiv curator",
+"heading": "Configuration",
+"text": "Complete Configuration: See .env.example for all available options and detailed documentation.",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.5443,
+"y": 0.657
+},
+{
+"repo": "arXiv curator",
+"heading": "Technology Stack",
+"text": "FastAPI, Purpose: REST API with automatic docs, Status: Ready. PostgreSQL 16, Purpose: Paper metadata and content storage, Status: Ready. OpenSearch 2.19, Purpose: Hybrid search engine (BM25 + Vector), Status: Ready. Apache Airflow 3.0, Purpose: Workflow automation, Status: Ready. Jina AI, Purpose: Embedding generation (Week 4), Status: Ready. Ollama, Purpose: Local LLM serving (Week 5), Status: Ready.",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.5413,
+"y": 0.6482
+},
+{
+"repo": "arXiv curator",
+"heading": "Technology Stack",
+"text": "Redis, Purpose: High-performance caching (Week 6), Status: Ready. Langfuse, Purpose: RAG pipeline observability (Week 6), Status: Ready.",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.5257,
+"y": 0.6654
+},
+{
+"repo": "arXiv curator",
+"heading": "API Endpoints Reference",
+"text": "/health, Method: GET, Description: Service health check, Week: Week 1. /api/v1/papers, Method: GET, Description: List stored papers, Week: Week 2. /api/v1/papers/{id}, Method: GET, Description: Get specific paper, Week: Week 2. /api/v1/search, Method: POST, Description: BM25 keyword search, Week: Week 3. /api/v1/hybrid-search/, Method: POST, Description: Hybrid search (BM25 + Vector), Week: Week 4.",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.5647,
+"y": 0.634
+},
+{
+"repo": "arXiv curator",
+"heading": "All Available Commands",
+"text": "make start, Description: Start all services. make stop, Description: Stop all services. make restart, Description: Restart all services. make status, Description: Show service status. make logs, Description: Show service logs. make health, Description: Check all services health. make setup, Description: Install Python dependencies. make format, Description: Format code. make lint, Description: Lint and type check. make test, Description: Run tests. make test-cov, Description: Run tests with coverage. make clean, Description: Clean up everything.",
+"url": "https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant",
+"x": 0.5207,
+"y": 0.6407
+},
+{
+"repo": "Azure compliance",
+"heading": "Multimodal-LLMOps-Compliance-QA-Pipeline",
+"text": "A production grade Multimodal Agentic RAG pipeline that audits video content against regulatory law, orchestrated end to end with LangGraph and Azure AI services.",
+"url": "https://github.com/PAWANPAHUNE/Azure-Compliance-Ingestion-Engine",
+"x": 0.9534,
+"y": 0.9411
+},
+{
+"repo": "Azure compliance",
+"heading": "Multimodal-LLMOps-Compliance-QA-Pipeline",
+"text": "The system takes a video source (currently YouTube), extracts its transcript and on screen text through Azure Video Indexer, retrieves the relevant regulatory clauses through a hybrid search layer, and produces a structured compliance verdict, all triggered through a single CLI command or API call and fully traced for observability.",
+"url": "https://github.com/PAWANPAHUNE/Azure-Compliance-Ingestion-Engine",
+"x": 0.9639,
+"y": 0.9626
+},
+{
+"repo": "Azure compliance",
+"heading": "Overview",
+"text": "A video is submitted through the CLI or the FastAPI backend. The audio transcript and any on screen text (OCR) are extracted through Azure Video Indexer. The extracted content is embedded and matched against a regulatory knowledge base using hybrid retrieval.",
+"url": "https://github.com/PAWANPAHUNE/Azure-Compliance-Ingestion-Engine",
+"x": 0.9818,
+"y": 0.9682
+},
+{
+"repo": "Azure compliance",
+"heading": "Overview",
+"text": "A LangGraph orchestrated agent reasons over the retrieved clauses and the video content to flag violations, cite the exact regulation, and produce an auditable compliance report. Every run is traced through LangSmith and monitored through Azure Application Insights, so failures and drift are visible rather than silent.",
+"url": "https://github.com/PAWANPAHUNE/Azure-Compliance-Ingestion-Engine",
+"x": 0.9711,
+"y": 0.9537
+},
+{
+"repo": "Azure compliance",
+"heading": "Overview",
+"text": "This is not a thin wrapper around an LLM call. It is a stateful, multi node agentic workflow with its own ingestion pipeline, vector store, and observability stack, designed the way a production LLMOps system should be built.",
+"url": "https://github.com/PAWANPAHUNE/Azure-Compliance-Ingestion-Engine",
+"x": 0.9396,
+"y": 0.9442
+},
+{
+"repo": "Azure compliance",
+"heading": "Key Features",
+"text": "Multimodal ingestion — pulls transcript and OCR text from video using Azure Video Indexer, not just plain text documents. Agentic orchestration with LangGraph — a graph of specialised nodes (video processing, retrieval, compliance auditing) rather than a single linear chain, allowing conditional routing and retries.",
+"url": "https://github.com/PAWANPAHUNE/Azure-Compliance-Ingestion-Engine",
+"x": 0.9779,
+"y": 0.9752
+},
+{
+"repo": "Azure compliance",
+"heading": "Key Features",
+"text": "Hybrid retrieval — dense vector search over Azure AI Search combined with regulatory document embeddings from Azure OpenAI. End to end ingest to audit workflow — a single FastAPI endpoint takes a raw video link in and returns a structured compliance verdict out.",
+"url": "https://github.com/PAWANPAHUNE/Azure-Compliance-Ingestion-Engine",
+"x": 0.9741,
+"y": 0.9883
+},
+{
+"repo": "Azure compliance",
+"heading": "Key Features",
+"text": "Full LLMOps observability — LangSmith traces every agent step and tool call, while Azure Application Insights captures system level logs, latency, and error metrics. CLI first design — main.py exposes a simple trigger interface for scripted or scheduled audits, on top of the same backend used by the API.",
+"url": "https://github.com/PAWANPAHUNE/Azure-Compliance-Ingestion-Engine",
+"x": 0.9358,
+"y": 0.9567
+},
+{
+"repo": "Azure compliance",
+"heading": "Architecture",
+"text": "Entry Points main.py acts as a CLI trigger that calls into the FastAPI backend, which is the single entry point for starting a compliance audit.",
+"url": "https://github.com/PAWANPAHUNE/Azure-Compliance-Ingestion-Engine",
+"x": 0.9499,
+"y": 0.9592
+},
+{
+"repo": "Azure compliance",
+"heading": "Architecture",
+"text": "Orchestration (LangGraph) The FastAPI backend hands off to a LangGraph powered RAG workflow, which coordinates three specialised components: Video Processor — uses yt-dlp to pull the source video and hands it to Azure Video Indexer for processing. Retrieval Engine — queries the vector store for the regulatory clauses relevant to the extracted content.",
+"url": "https://github.com/PAWANPAHUNE/Azure-Compliance-Ingestion-Engine",
+"x": 0.9889,
+"y": 0.9708
+},
+{
+"repo": "Azure compliance",
+"heading": "Architecture",
+"text": "Compliance Auditor — reasons over the retrieved clauses and the video insights to produce the final audit verdict.",
+"url": "https://github.com/PAWANPAHUNE/Azure-Compliance-Ingestion-Engine",
+"x": 0.9559,
+"y": 0.9911
+},
+{
+"repo": "Azure compliance",
+"heading": "Architecture",
+"text": "Azure Infrastructure and Managed Services Azure Blob Storage temporarily holds the video file during processing. Azure Video Indexer extracts the transcript and OCR text and returns them as structured insights. Azure AI Search stores and serves the vector embeddings of the regulatory corpus for retrieval.",
+"url": "https://github.com/PAWANPAHUNE/Azure-Compliance-Ingestion-Engine",
+"x": 0.995,
+"y": 1.0
+},
+{
+"repo": "Azure compliance",
+"heading": "Architecture",
+"text": "External Intelligence and Observability YouTube is the current video source. Azure OpenAI provides both the LLM reasoning and the embedding model used across the pipeline. Azure Application Insights captures logs and system metrics. LangSmith provides step by step tracing and debugging of every agent run.",
+"url": "https://github.com/PAWANPAHUNE/Azure-Compliance-Ingestion-Engine",
+"x": 0.9605,
+"y": 0.9975
+},
+{
+"repo": "Azure compliance",
+"heading": "Tech Stack",
+"text": "Orchestration, Technology: LangGraph, LangChain. API layer, Technology: FastAPI. Video ingestion, Technology: yt-dlp, Azure Video Indexer. LLM and embeddings, Technology: Azure OpenAI. Vector store, Technology: Azure AI Search. Object storage, Technology: Azure Blob Storage. Observability, Technology: LangSmith, Azure Application Insights. Language, Technology: Python.",
+"url": "https://github.com/PAWANPAHUNE/Azure-Compliance-Ingestion-Engine",
+"x": 0.9917,
+"y": 0.995
+},
+{
+"repo": "Azure compliance",
+"heading": "Configuration",
+"text": "AZURE_OPENAI_ENDPOINT, Description: Endpoint for the Azure OpenAI resource used for LLM calls and embeddings. AZURE_OPENAI_API_KEY, Description: API key for Azure OpenAI. AZURE_SEARCH_ENDPOINT, Description: Endpoint for the Azure AI Search vector index. AZURE_SEARCH_API_KEY, Description: API key for Azure AI Search. AZURE_VIDEO_INDEXER_ACCOUNT_ID, Description: Account ID for Azure Video Indexer.",
+"url": "https://github.com/PAWANPAHUNE/Azure-Compliance-Ingestion-Engine",
+"x": 0.9975,
+"y": 0.9857
+},
+{
+"repo": "Azure compliance",
+"heading": "Configuration",
+"text": "AZURE_VIDEO_INDEXER_API_KEY, Description: API key for Azure Video Indexer. AZURE_STORAGE_CONNECTION_STRING, Description: Connection string for the Blob Storage account holding temp video files. LANGSMITH_API_KEY, Description: API key for LangSmith tracing. LANGSMITH_PROJECT, Description: LangSmith project name for this pipeline.",
+"url": "https://github.com/PAWANPAHUNE/Azure-Compliance-Ingestion-Engine",
+"x": 1.0,
+"y": 0.9788
+},
+{
+"repo": "Azure compliance",
+"heading": "Observability",
+"text": "LangSmith captures the full LangGraph execution, every node call, every tool invocation, and the reasoning trace of the Compliance Auditor, which makes it possible to debug why a particular verdict was reached. Azure Application Insights captures system level telemetry, including API latency, error rates, and throughput, so operational health is monitored separately from agent behaviour.",
+"url": "https://github.com/PAWANPAHUNE/Azure-Compliance-Ingestion-Engine",
+"x": 0.9434,
+"y": 0.9819
+},
+{
+"repo": "Azure compliance",
+"heading": "Observability",
+"text": "This separation, agent level tracing through LangSmith and system level telemetry through Application Insights, is what makes the pipeline auditable as a production LLMOps system rather than a notebook experiment.",
+"url": "https://github.com/PAWANPAHUNE/Azure-Compliance-Ingestion-Engine",
+"x": 0.9312,
+"y": 0.9656
+},
+{
+"repo": "Truck routing",
+"heading": "Weather-aware truck routing",
+"text": "Compares up to three truck routes using the forecast at the time the truck will reach each point, applies wind, rain, snow and load rules, and recommends one. React + Django.",
+"url": "https://github.com/PAWANPAHUNE/weather-aware-truck-routing",
+"x": 0.4881,
+"y": 0.1781
+},
+{
+"repo": "Truck routing",
+"heading": "Weather-aware truck routing",
+"text": "Pick origin and destination from a dropdown of common freight cities, or type any city or address to search.",
+"url": "https://github.com/PAWANPAHUNE/weather-aware-truck-routing",
+"x": 0.4944,
+"y": 0.1917
+},
+{
+"repo": "Truck routing",
+"heading": "Weather-aware truck routing",
+"text": "Live app: (the free server can take about a minute to wake).",
+"url": "https://github.com/PAWANPAHUNE/weather-aware-truck-routing",
+"x": 0.4718,
+"y": 0.1968
+},
+{
+"repo": "Truck routing",
+"heading": "How it works",
+"text": "Routes. Valhalla truck routing. If fewer than three distinct routes come back, it also tries detours through points either side of the midpoint and drops near-duplicates. Checkpoints. Every 10, 25 or 50 miles plus the destination. ETAs come from the router's per-segment times, not an average speed. Weather. Open-Meteo hourly forecast, fetched in batches for a grid of cells and cached.",
+"url": "https://github.com/PAWANPAHUNE/weather-aware-truck-routing",
+"x": 0.4628,
+"y": 0.1638
+},
+{
+"repo": "Truck routing",
+"heading": "How it works",
+"text": "If Open-Meteo refuses the server (see Limitations), the browser fetches the same forecasts and the server builds the plan from them. Risk. Each checkpoint takes its worst condition. Load rules can only raise a level. The heatmap colours each corridor cell with the same load-adjusted levels. Recommendation. Compared one tier at a time (below). Heatmap.",
+"url": "https://github.com/PAWANPAHUNE/weather-aware-truck-routing",
+"x": 0.449,
+"y": 0.1666
+},
+{
+"repo": "Truck routing",
+"heading": "How it works",
+"text": "All 49 hours (0 to 48) arrive with the plan, so the slider only changes paint properties and never refetches.",
+"url": "https://github.com/PAWANPAHUNE/weather-aware-truck-routing",
+"x": 0.4659,
+"y": 0.1518
+},
+{
+"repo": "Truck routing",
+"heading": "API",
+"text": "GET /api/health, Purpose: Liveness; the web app calls it on load to wake a sleeping server. GET /api/geocode?q=, Purpose: Place suggestions. POST /api/plan, Purpose: origin, destination (lat, lon), departure (ISO 8601 with offset), load_lb, interval_miles. Answers 409 with weather_urls when the browser must fetch the forecasts, then accepts them as weather.",
+"url": "https://github.com/PAWANPAHUNE/weather-aware-truck-routing",
+"x": 0.4565,
+"y": 0.1892
+},
+{
+"repo": "Truck routing",
+"heading": "Interpretation of the rules",
+"text": "Ranges share edges or leave gaps, Decision: Half-open bands; a shared edge goes to the higher level. Rain 1.00 and snow 3.0 are still Severe, since No Travel is \"greater than\". Sustained wind or gusts, Decision: Rules apply to gusts, the usual hazard for high-sided vehicles. Both are shown.",
+"url": "https://github.com/PAWANPAHUNE/weather-aware-truck-routing",
+"x": 0.4804,
+"y": 0.1486
+},
+{
+"repo": "Truck routing",
+"heading": "Interpretation of the rules",
+"text": "Where No Travel ranks, Decision: Above everything: fewest No Travel, then Severe, then High miles, then average risk, then travel time. \"Average risk\", Decision: Levels scored 0-4, weighted by miles. When average risks tie, Decision: Compared in steps of 0.1. Otherwise a slower route can win only because its extra calm miles dilute the same exposure. Values either side of a step boundary still differ.",
+"url": "https://github.com/PAWANPAHUNE/weather-aware-truck-routing",
+"x": 0.5034,
+"y": 0.158
+},
+{
+"repo": "Truck routing",
+"heading": "Interpretation of the rules",
+"text": "Miles per checkpoint, Decision: Each covers half the distance to its neighbours, so totals equal route length. Totals can change with the interval. Slider hour 0, Decision: The departure time. Rain, Decision: Open-Meteo rain plus showers. Hourly values, Decision: Read from the hour mark following the ETA, since gusts and precipitation describe the preceding hour.",
+"url": "https://github.com/PAWANPAHUNE/weather-aware-truck-routing",
+"x": 0.4776,
+"y": 0.1547
+},
+{
+"repo": "Truck routing",
+"heading": "Limitations",
+"text": "The public Valhalla server rejects truck trips over about 1,500 km straight-line. Longer trips use OSRM car routing, and the app says so. Truck height and weight restrictions are not checked there, and the load weight is not sent to either router; it affects risk only. Long trips use a coarser weather grid to stay within Open-Meteo's free per-minute limit, and the app says so.",
+"url": "https://github.com/PAWANPAHUNE/weather-aware-truck-routing",
+"x": 0.475,
+"y": 0.171
+},
+{
+"repo": "Truck routing",
+"heading": "Limitations",
+"text": "Several large plans within a minute can still hit that limit. Free hosting shares one outbound address between many apps, and Open-Meteo's daily quota is counted per address. When it is used up, forecasts come through the visitor's browser. The server checks their shape and time window but cannot prove they are genuine, so such plans are never cached or shared with other visitors.",
+"url": "https://github.com/PAWANPAHUNE/weather-aware-truck-routing",
+"x": 0.4451,
+"y": 0.1845
+},
+{
+"repo": "Truck routing",
+"heading": "Limitations",
+"text": "Departures must fall within the forecast range (about the next 12 days). No hours-of-service breaks: ETAs assume continuous driving. Public OpenStreetMap-based services (Valhalla, OSRM, Photon, OpenFreeMap) and Open-Meteo's free tier are for light, non-commercial use. Production use needs paid or self-hosted services.",
+"url": "https://github.com/PAWANPAHUNE/weather-aware-truck-routing",
+"x": 0.4602,
+"y": 0.1751
+},
+{
+"repo": "Truck routing",
+"heading": "Deploy",
+"text": "API (Render): create a Blueprint from this repository (render.yaml) and set CORS_ALLOWED_ORIGINS to the web app's address. Web (Vercel): import the repository, set the root directory to frontend, and set VITE_API_URL to the API address.",
+"url": "https://github.com/PAWANPAHUNE/weather-aware-truck-routing",
+"x": 0.4534,
+"y": 0.2006
+},
+{
+"repo": "Speech to text",
+"heading": "Speech to Text Transformer from Scratch",
+"text": "A Transformer-based speech-to-text model built from scratch in PyTorch. Raw audio waveforms go in, text transcriptions come out. No pre-trained models, no external APIs. Every component is written and trained from zero.",
+"url": "https://github.com/PAWANPAHUNE/Speech-to-Text-Transformers-From-Scratch",
+"x": 0.2601,
+"y": 0.6888
+},
+{
+"repo": "Speech to text",
+"heading": "The problem with raw audio",
+"text": "Audio at 16kHz is a long sequence. A 7-second clip has 112,000 samples. Self-attention on that would need a 112k × 112k matrix, which is 12.5 billion values. That's not going to work.",
+"url": "https://github.com/PAWANPAHUNE/Speech-to-Text-Transformers-From-Scratch",
+"x": 0.257,
+"y": 0.7435
+},
+{
+"repo": "Speech to text",
+"heading": "The problem with raw audio",
+"text": "So the model compresses the audio first with convolutions, then runs attention on the shorter sequence.",
+"url": "https://github.com/PAWANPAHUNE/Speech-to-Text-Transformers-From-Scratch",
+"x": 0.2362,
+"y": 0.7238
+},
+{
+"repo": "Speech to text",
+"heading": "Architecture",
+"text": "Convolutional Downsampling shrinks the sequence from ~112k to ~3,500 time steps using strided convolutions. Mean pooling gives 2x reduction, then four residual blocks each with stride 2 give another 16x. That's 32x total. Each block also extracts local features from the raw waveform through learned filters.",
+"url": "https://github.com/PAWANPAHUNE/Speech-to-Text-Transformers-From-Scratch",
+"x": 0.2145,
+"y": 0.7204
+},
+{
+"repo": "Speech to text",
+"heading": "Architecture",
+"text": "Transformer Encoder applies self-attention over the downsampled features so each position can attend to the full sequence. 6 layers with 4 attention heads, sinusoidal positional encoding, pre-norm residual connections, and GELU activations in the feed-forward blocks.",
+"url": "https://github.com/PAWANPAHUNE/Speech-to-Text-Transformers-From-Scratch",
+"x": 0.2099,
+"y": 0.6927
+},
+{
+"repo": "Speech to text",
+"heading": "Architecture",
+"text": "Residual Vector Quantizer snaps continuous representations to discrete codebook entries. Vanilla VQ loses information because you're mapping to a single nearest neighbor. RVQ fixes this by quantizing with the first codebook, computing the residual error, then quantizing that error with a second codebook. Repeat for 4 codebooks. Each one captures finer details the previous ones missed.",
+"url": "https://github.com/PAWANPAHUNE/Speech-to-Text-Transformers-From-Scratch",
+"x": 0.2058,
+"y": 0.7405
+},
+{
+"repo": "Speech to text",
+"heading": "Architecture",
+"text": "CTC Loss handles the mismatch between thousands of audio frames and a few dozen characters of text. It considers all possible alignments between the output sequence and the target transcript, so you don't need frame-level labels. During decoding, repeated characters collapse and blank tokens get removed.",
+"url": "https://github.com/PAWANPAHUNE/Speech-to-Text-Transformers-From-Scratch",
+"x": 0.1991,
+"y": 0.7304
+},
+{
+"repo": "Speech to text",
+"heading": "Tokenizer",
+"text": "Character-level with 28 tokens: A through Z, a space, and a CTC blank token. Small vocabulary, no out-of-vocabulary problems, and pairs naturally with CTC since CTC predicts one character per time step.",
+"url": "https://github.com/PAWANPAHUNE/Speech-to-Text-Transformers-From-Scratch",
+"x": 0.2389,
+"y": 0.6857
+},
+{
+"repo": "Speech to text",
+"heading": "Training results",
+"text": "I trained on the LJ Speech dataset on an A100 GPU (via RunPod).",
+"url": "https://github.com/PAWANPAHUNE/Speech-to-Text-Transformers-From-Scratch",
+"x": 0.2419,
+"y": 0.7069
+},
+{
+"repo": "Speech to text",
+"heading": "Training results",
+"text": "Training on the full 13,100 clips for 3 hours produced garbage. A basic Transformer STT from scratch needs way more compute for that much data.",
+"url": "https://github.com/PAWANPAHUNE/Speech-to-Text-Transformers-From-Scratch",
+"x": 0.2325,
+"y": 0.7105
+},
+{
+"repo": "Speech to text",
+"heading": "Training results",
+"text": "Cutting down to 200 clips and letting the model overfit gave recognizable transcriptions after about 2 hours. It memorized those clips, which is the point. The goal here is understanding how the pieces fit together, not building a production system.",
+"url": "https://github.com/PAWANPAHUNE/Speech-to-Text-Transformers-From-Scratch",
+"x": 0.245,
+"y": 0.7135
+},
+{
+"repo": "Speech to text",
+"heading": "Training results",
+"text": "The loss combines CTC loss with VQ loss. VQ loss uses a warmup schedule (starts at weight 10.0, linearly decays to 0.5 over 1,000 steps) to let the codebooks stabilize before CTC takes over.",
+"url": "https://github.com/PAWANPAHUNE/Speech-to-Text-Transformers-From-Scratch",
+"x": 0.2022,
+"y": 0.7366
+},
+{
+"repo": "Speech to text",
+"heading": "Further reading",
+"text": "Attention Is All You Need (Vaswani et al., 2017) CTC Loss (Graves et al., 2006) VQ-VAE (van den Oord et al., 2017) SoundStream (Zeghidour et al., 2021) introduces RVQ for audio wav2vec 2.0 (Baevski et al., 2020) Whisper (Radford et al., 2022) DeepSpeech 2 (Amodei et al., 2015) LJ Speech Dataset",
+"url": "https://github.com/PAWANPAHUNE/Speech-to-Text-Transformers-From-Scratch",
+"x": 0.2176,
+"y": 0.6995
+},
+{
+"repo": "Text to speech",
+"heading": "Tacotron2: Autoregressive Spectrogram Generation",
+"text": "One of the first stages of many Text-to-Speech (TTS) systems is to take text and conditionally generate a Mel Spectrogram. We can then take this magnitude spectrogram and use Griffin-Lim, or fancier Vocoders like HifiGAN, to then synthesize audio.",
+"url": "https://github.com/PAWANPAHUNE/Text-to-Speech-Model-From-Scratch",
+"x": 0.2939,
+"y": 0.7264
+},
+{
+"repo": "Text to speech",
+"heading": "Tacotron2: Autoregressive Spectrogram Generation",
+"text": "Tacotron2 is one such early example, using a Sequence to Sequence model along with Location Sensitive Attention to encourage learning the alignment of Text and its cooresponding Mel Spectrogram.",
+"url": "https://github.com/PAWANPAHUNE/Text-to-Speech-Model-From-Scratch",
+"x": 0.3296,
+"y": 0.7163
+},
+{
+"repo": "Text to speech",
+"heading": "Dataset",
+"text": "We will be training on the standard LJSpeech dataset that you can download for free! It is about 25 hours of high quality audio from a single speaker. We can quickly create a train/test split for this dataset using the prep_splits.py file! This will produce a train_metadata.csv and a test_metadata.csv",
+"url": "https://github.com/PAWANPAHUNE/Text-to-Speech-Model-From-Scratch",
+"x": 0.29,
+"y": 0.703
+},
+{
+"repo": "Text to speech",
+"heading": "Train Model",
+"text": "You can see a full launch script in train_taco.sh that will let you mess with all the different options!",
+"url": "https://github.com/PAWANPAHUNE/Text-to-Speech-Model-From-Scratch",
+"x": 0.3204,
+"y": 0.6961
+},
+{
+"repo": "Text to speech",
+"heading": "Important Note",
+"text": "One thing to keep in mind is the scaling of the Mel Spectrograms. By default, we take our spectrograms and convert them to decibels scaling the values of our specrogram between roughly -100 to 0. I had some issues with convergence here even though this is the way the NVIDIA/tacotron2 implementation had trained it (they did a simple log transform instead of decibel but same idea).",
+"url": "https://github.com/PAWANPAHUNE/Text-to-Speech-Model-From-Scratch",
+"x": 0.2781,
+"y": 0.7466
+},
+{
+"repo": "Text to speech",
+"heading": "Important Note",
+"text": "So I followed closer to kaituoxu/Tacotron2 and scaled the values of the spectrogram between -4 and 4. Why 4? I don't think there is a reason, we could have done -5 to 5 or -1 to 1 and it would have all worked the same. But this makes sure our data is essentially zero centered and our neural networks will be happier with it!",
+"url": "https://github.com/PAWANPAHUNE/Text-to-Speech-Model-From-Scratch",
+"x": 0.3048,
+"y": 0.7503
+},
+{
+"repo": "Text to speech",
+"heading": "Training Results",
+"text": "Generating Mel Spectrograms (especially with Teacher-Forcing) is not that hard. The tough part is learning the alignment between the text and the mel spectrograms. I plot here training results for a single sample for the first few epochs. Pay close attention to the alignment plot as we plot the attention weights of how much emphasis the model is placing on each character at each decoder step for the mel bins.",
+"url": "https://github.com/PAWANPAHUNE/Text-to-Speech-Model-From-Scratch",
+"x": 0.3261,
+"y": 0.7332
+},
+{
+"repo": "Malaria detection",
+"heading": "Overview",
+"text": "This project presents a comprehensive, end-to-end implementation of a deep learning pipeline for the detection of malaria parasites in cell images. Using the TensorFlow Datasets malaria dataset, the project spans the full model development lifecycle — from raw data ingestion and preprocessing through model architecture design, training, evaluation, and experiment tracking in a production-oriented MLOps environment.",
+"url": "https://github.com/PAWANPAHUNE/Malaria_Parasite_Detection_end_to_end_Deep_Learning_Project",
+"x": 0.4376,
+"y": 0.4612
+},
+{
+"repo": "Malaria detection",
+"heading": "Overview",
+"text": "The primary objective is to build a robust binary classification system capable of distinguishing between parasitized and uninfected blood cell images with high diagnostic accuracy. The project is structured to reflect industry-standard practices in deep learning engineering and serves as a reference implementation for applied computer vision in the medical imaging domain.",
+"url": "https://github.com/PAWANPAHUNE/Malaria_Parasite_Detection_end_to_end_Deep_Learning_Project",
+"x": 0.4293,
+"y": 0.4665
+},
+{
+"repo": "Malaria detection",
+"heading": "Dataset",
+"text": "Source: TensorFlow Datasets — malaria Total Samples: 27,558 cell images Classes: Parasitized, Uninfected (binary classification) Split: 80% training / 10% validation / 10% test Preprocessing: Resize to 224x224, normalization to [0, 1]",
+"url": "https://github.com/PAWANPAHUNE/Malaria_Parasite_Detection_end_to_end_Deep_Learning_Project",
+"x": 0.4186,
+"y": 0.4571
+},
+{
+"repo": "Malaria detection",
+"heading": "Neural Network Foundations with TensorFlow",
+"text": "Task formulation and problem framing for supervised classification Data ingestion, pipeline construction, and train/val/test splitting Linear regression as a baseline model for car price prediction Loss function design, optimizer configuration, and gradient-based training Performance measurement, validation strategy, and corrective diagnostics",
+"url": "https://github.com/PAWANPAHUNE/Malaria_Parasite_Detection_end_to_end_Deep_Learning_Project",
+"x": 0.4149,
+"y": 0.4639
+},
+{
+"repo": "Malaria detection",
+"heading": "Convolutional Neural Networks for Malaria Diagnosis",
+"text": "Data visualization and exploratory analysis of cell image distributions Preprocessing pipeline using tf.data with batching, shuffling, and prefetching Theoretical foundations of convolutional neural networks — receptive fields, feature maps, pooling LeNet-inspired architecture implementation with BatchNormalization and ReLU activations Binary cross-entropy loss formulation for two-class classification Model training, evaluation on held-out test data, and persistence to Google Drive",
+"url": "https://github.com/PAWANPAHUNE/Malaria_Parasite_Detection_end_to_end_Deep_Learning_Project",
+"x": 0.4251,
+"y": 0.4455
+},
+{
+"repo": "Malaria detection",
+"heading": "Advanced Model Architectures",
+"text": "Functional API: Construction of non-sequential computation graphs supporting skip connections, multi-input and multi-output architectures Model Subclassing: Custom model classes via tf.keras.Model for full architectural control Custom Layers: Implementation of bespoke layer logic with trainable parameters",
+"url": "https://github.com/PAWANPAHUNE/Malaria_Parasite_Detection_end_to_end_Deep_Learning_Project",
+"x": 0.4216,
+"y": 0.4822
+},
+{
+"repo": "Malaria detection",
+"heading": "Classification Model Evaluation",
+"text": "Precision, recall, and accuracy — definitions, trade-offs, and contextual interpretation in medical diagnostics Confusion matrix analysis for false positive and false negative profiling ROC curve generation and AUC scoring for threshold-independent performance assessment",
+"url": "https://github.com/PAWANPAHUNE/Malaria_Parasite_Detection_end_to_end_Deep_Learning_Project",
+"x": 0.3987,
+"y": 0.4546
+},
+{
+"repo": "Malaria detection",
+"heading": "Performance Optimization",
+"text": "TensorFlow Callbacks — early stopping, reduce-on-plateau, and custom callback design Learning rate scheduling strategies — step decay, exponential decay, cosine annealing Model checkpointing for best-weight preservation across training epochs Diagnosing and mitigating overfitting and underfitting through regularization techniques",
+"url": "https://github.com/PAWANPAHUNE/Malaria_Parasite_Detection_end_to_end_Deep_Learning_Project",
+"x": 0.4121,
+"y": 0.4766
+},
+{
+"repo": "Malaria detection",
+"heading": "Data Augmentation",
+"text": "Augmentation using tf.image and Keras preprocessing layers Mixup augmentation — interpolation-based sample synthesis CutMix augmentation — patch-based label mixing for improved generalization Albumentations integration for advanced augmentation pipelines",
+"url": "https://github.com/PAWANPAHUNE/Malaria_Parasite_Detection_end_to_end_Deep_Learning_Project",
+"x": 0.4404,
+"y": 0.4415
+},
+{
+"repo": "Malaria detection",
+"heading": "Advanced TensorFlow",
+"text": "Custom loss functions and evaluation metrics via tf.keras Eager execution versus graph mode — performance implications and debugging considerations Custom training loops with tf.GradientTape for fine-grained control over the optimization process",
+"url": "https://github.com/PAWANPAHUNE/Malaria_Parasite_Detection_end_to_end_Deep_Learning_Project",
+"x": 0.4022,
+"y": 0.4483
+},
+{
+"repo": "Malaria detection",
+"heading": "TensorBoard Integration",
+"text": "Scalar logging for loss and accuracy across training epochs Computation graph visualization for architecture inspection Hyperparameter comparison across experimental runs Profiling and performance bottleneck identification",
+"url": "https://github.com/PAWANPAHUNE/Malaria_Parasite_Detection_end_to_end_Deep_Learning_Project",
+"x": 0.3911,
+"y": 0.491
+},
+{
+"repo": "Malaria detection",
+"heading": "MLOps with Weights and Biases",
+"text": "Experiment tracking — logging hyperparameters, metrics, and artifacts per run Hyperparameter tuning via W&B Sweeps with Bayesian and grid search strategies Dataset versioning for reproducible data pipelines Model versioning and artifact registry for deployment-ready model management",
+"url": "https://github.com/PAWANPAHUNE/Malaria_Parasite_Detection_end_to_end_Deep_Learning_Project",
+"x": 0.4078,
+"y": 0.5043
+},
+{
+"repo": "Malaria detection",
+"heading": "Model Architecture",
+"text": "Optimizer: Adam (lr=0.001) Loss: Binary Cross-Entropy Metrics: Accuracy, Precision, Recall, AUC",
+"url": "https://github.com/PAWANPAHUNE/Malaria_Parasite_Detection_end_to_end_Deep_Learning_Project",
+"x": 0.3835,
+"y": 0.4691
+},
+{
+"repo": "Malaria detection",
+"heading": "Environment and Dependencies",
+"text": "Runtime: Google Colab with GPU acceleration (T4/A100) connected via VS Code Remote",
+"url": "https://github.com/PAWANPAHUNE/Malaria_Parasite_Detection_end_to_end_Deep_Learning_Project",
+"x": 0.3863,
+"y": 0.4796
+},
+{
+"repo": "Malaria detection",
+"heading": "Results",
+"text": "Results are logged per experiment run via Weights and Biases for full reproducibility.",
+"url": "https://github.com/PAWANPAHUNE/Malaria_Parasite_Detection_end_to_end_Deep_Learning_Project",
+"x": 0.3956,
+"y": 0.5007
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Computer Vision Based Laser-Line Triangulation Sensor for Weld Bead Geometry Measurement",
+"text": "A low-cost 3D-printed camera + line-laser sensor for a robotic MIG torch, with checkerboard camera calibration, laser-plane calibration and an image-processing pipeline. It measures the width, height and cross-section area of a surface feature from a single photo.",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.1289,
+"y": 0.0389
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Computer Vision Based Laser-Line Triangulation Sensor for Weld Bead Geometry Measurement",
+"text": "Left: the parametric fixture holding the camera and laser on the torch neck (CAD). Right: the detected laser stripe (green) stepping up over a 50 mm reference box.",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.1468,
+"y": 0.06
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Highlights",
+"text": "Camera calibration (Zhang, 57 checkerboard views), Result: 0.467 px RMS reprojection error (held-out half: 0.44 px). Laser-plane calibration (6 poses, 487 points), Result: 0.36 mm RMS plane residual, leave-one-out 0.31–0.58 mm. Height of a 50.0 mm reference box (direct triangulation), Result: 50.38 mm (+0.38 mm, +0.8 %). Height of the same box (fully automatic app pipeline), Result: 52.04 mm (+4.1 %).",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.0343,
+"y": 0.045
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Highlights",
+"text": "Synthetic beads (known geometry), Result: height within 0.5 %. Predicted height resolution at the design stand-off (100–200 mm), Result: 0.06–0.23 mm. Fixture, Result: 3D-printable, all fasteners printed, camera tilt lockable 0–45° in 5° steps, all fits verified in CAD.",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.1264,
+"y": 0.0783
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Contents",
+"text": "How it works Hardware CAD fixture design Camera calibration (checkerboard) Laser-plane calibration Measurement pipeline and key formulas Results and validation Software: quick start Repository structure Roadmap",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.1353,
+"y": 0.0493
+},
+{
+"repo": "Laser weld sensor",
+"heading": "How it works",
+"text": "A red line laser projects a thin stripe across the part. The camera views the stripe from a position offset by the baseline b ≈ 56 mm. Wherever the surface rises, the stripe shifts sideways in the image. After calibration, every stripe pixel is turned into a 3D point by intersecting its viewing ray with the laser plane. One image gives one complete cross-section (profile) of the surface.",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.1154,
+"y": 0.0299
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Hardware",
+"text": "Camera, Specification: Arducam UC-852 USB module, 1280 × 800, board 38 × 38 mm, holes 5 mm from the edges. Laser, Specification: Red line laser, Ø 11 mm × 35 mm, cylindrical. Fixture, Specification: 3D-printed (PETG/PLA), camera–laser spacing fixed at 55 mm by CAD. Mount, Specification: Torch neck of a welding robot (Ø 16–65 mm, ratchet straps).",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.1505,
+"y": 0.0329
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Hardware",
+"text": "Calibration target, Specification: Printed checkerboard, 9 × 6 inner corners, 25.0 mm squares (checked: 4 squares = 100 mm), glued to rigid board.",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.1217,
+"y": 0.0208
+},
+{
+"repo": "Laser weld sensor",
+"heading": "CAD fixture design",
+"text": "The fixture is fully parametric (OpenSCAD). It went through three design iterations. The final kit is printable with no metal screws: pins, locking forks, a snap-on laser clip and ratchet straps are all printed.",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.1684,
+"y": 0.0532
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Design iterations",
+"text": "v2: separate carrier + battery saddle: , v3 (final): side-by-side, tilting yoke: .",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.157,
+"y": 0.005
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Final design (v3)",
+"text": "Layout: camera and laser side by side on one base plate, 55 mm apart (the triangulation baseline). The laser points perpendicular to the plate. Camera tilt: the camera sits on a yoke that pivots in the board plane. Angle-lock plates (0–45° in 5° steps, LEFT/RIGHT) key into an arc slot, so the angle cannot drift with vibration. Camera board: held by four press-fit pins (28 mm hole pitch).",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.1382,
+"y": 0.0
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Final design (v3)",
+"text": "Laser: 90° V-cradle plus a snap-on U-clip with a 0.6 mm preload (~40 N in PETG). Three clip sizes cover Ø 10.6–11.4 mm. Torch mount: V-saddle clamp block with printed ratchet straps (neck Ø 16–65 mm), joined to the base by four pins with sliding locking forks. Verification: every part was modelled in its installed position and checked by boolean intersection at all ten tilt angles.",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.1543,
+"y": 0.0025
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Assembly (shop-screw version)",
+"text": "Clamp block: , Laser: , Camera holder + angle plates: . 4. Camera board, Clamp block: 5. Mount on torch, Laser: 6. Finished, Camera holder + angle plates: Assembled with printed kit. Clamp block: , Laser: , Camera holder + angle plates: .",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.1657,
+"y": 0.0106
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Assembly (shop-screw version)",
+"text": "Full instructions: cad/fixture_final/ASSEMBLY_GUIDE.pdf. STL files: cad/fixture_final/. Sources: cad/fixture_final/5_source_CAD/.",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.1628,
+"y": 0.0423
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Camera calibration (checkerboard)",
+"text": "Zhang's method: several views of a planar checkerboard at different tilts give homographies, from which the intrinsic matrix K and lens distortion are solved and then refined by minimising the reprojection error (cv2.calibrateCamera, Brown–Conrady model, k₃ fixed).",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.0867,
+"y": 0.0078
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Camera calibration (checkerboard)",
+"text": "Focal length f x , f y, Value: 939.61 px, 941.85 px. Principal point c x , c y, Value: 689.00 px, 356.97 px. Distortion k₁, k₂, p₁, p₂, k₃, Value: 0.0549, 0.0760, 0.0023, 0.0063, 0 (fixed). RMS reprojection error, Value: 0.467 px (per view 0.23–0.76 px, median 0.38 px). Views used, Value: 57 (1280 × 800).",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.047,
+"y": 0.0271
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Camera calibration (checkerboard)",
+"text": "Lessons learned in the first calibration round: a bent paper board and views that only rotate within the floor plane gave 1.48 px RMS and a wrong focal length. The fix was a rigid board, real tilts and the picture guide above.",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.0902,
+"y": 0.0182
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Laser-plane calibration",
+"text": "For each pose the board is photographed laser OFF and laser ON without moving anything. The difference image isolates the stripe. The board pose comes from PnP. Every stripe pixel's ray is intersected with the board plane, giving 3D points that lie in the laser plane. A robust 3D line fit per pose rejects stray points, and an SVD plane fit over all poses gives the laser plane.",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.1057,
+"y": 0.0139
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Laser-plane calibration",
+"text": "Laser orientation matters. The stripe must be perpendicular to the camera–laser baseline (a \"T\" shape). With the laser rotated 90° in its cradle, the 50 mm box shift grew from 1.9 px to 8.8 px (predicted: 7.6 px).",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.0597,
+"y": 0.0355
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Laser-plane calibration",
+"text": "Plane n·X + d = 0, Value: n = (−0.9287, 0.3292, −0.1708), d = −56.65 mm. Points / poses, Value: 487 / 6 (100 % inliers). RMS / max residual, Value: 0.36 mm / 1.12 mm. Leave-one-out RMS per pose, Value: 0.31–0.58 mm. Camera-to-plane distance, Value: 56.6 mm (CAD spacing 55 mm).",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.0623,
+"y": 0.0558
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Measurement pipeline and key formulas",
+"text": "5. Geometry extraction: Base line: a RANSAC line fitted to the profile on both sides of the feature. Height: the moving-median peak above the base line. Width: measured between the half-height edges (β = 0.5 for boxes, 0.05 for weld beads). Area: the integral of the profile above the base line. Confidence: a score from stripe coverage and fit quality. Results below the threshold are flagged.",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.1089,
+"y": 0.0726
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Measurement pipeline and key formulas",
+"text": "The app refuses to report millimetres when the calibration file is missing or fails validation.",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.0296,
+"y": 0.0754
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Reference box (true height 50.0 mm)",
+"text": "Direct triangulation against the floor plane, Height (mm): 50.38, Error: +0.38 mm (+0.8 %), Confidence: –. Automatic pipeline, capture 1, Height (mm): 52.04, Error: +2.04 mm (+4.1 %), Confidence: 0.99. Automatic pipeline, capture 2 (box next to the stand foot), Height (mm): 54.15, Error: +4.15 mm (+8.3 %), Confidence: 0.95.",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.0368,
+"y": 0.0683
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Reference box (true height 50.0 mm)",
+"text": "The single-point scatter on the box top was 1.45 mm (1σ) at a 592 mm stand-off, matching the predicted ≈2 mm resolution. The median over 121 points brings it well below 1 mm. In capture 2 the stripe crossed the stand foot, which corrupted the base line on one side; the app warned about this.",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.0648,
+"y": 0.085
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Synthetic beads (known geometry)",
+"text": "8.0 mm, Measured: 8.51 mm, True height: 2.0 mm, Measured: 2.000 mm, Height error: 0.0 %. 6.0 mm, Measured: 6.40 mm, True height: 1.2 mm, Measured: 1.205 mm, Height error: +0.4 %. 10.0 mm, Measured: 10.54 mm, True height: 3.0 mm, Measured: 3.005 mm, Height error: +0.2 %.",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.0989,
+"y": 0.0884
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Synthetic beads (known geometry)",
+"text": "Detection stayed reliable with noise, a weak laser, saturation, gaps, reflections, an off-centre bead and a tilted plate (confidence 0.74–1.00).",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.1407,
+"y": 0.0657
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Resolution vs stand-off",
+"text": "100 mm, Sensitivity f x b/Z²: 5.32 px/mm, Height resolution (δu = 0.3 px): 0.06 mm. 150 mm, Sensitivity f x b/Z²: 2.36 px/mm, Height resolution (δu = 0.3 px): 0.13 mm. 200 mm, Sensitivity f x b/Z²: 1.33 px/mm, Height resolution (δu = 0.3 px): 0.23 mm. 300 mm, Sensitivity f x b/Z²: 0.59 px/mm, Height resolution (δu = 0.3 px): 0.51 mm.",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.0559,
+"y": 0.0628
+},
+{
+"repo": "Laser weld sensor",
+"heading": "Resolution vs stand-off",
+"text": "592 mm (bench test), Sensitivity f x b/Z²: 0.15 px/mm, Height resolution (δu = 0.3 px): 1.98 mm.",
+"url": "https://github.com/PAWANPAHUNE/-Computer-Vision-Based-Laser-Line-Triangulation-Sensor-for-Weld-Bead-Geometry-Measurement",
+"x": 0.0703,
+"y": 0.0819
+},
+{
+"repo": "AlphaHVAC",
+"heading": "AlphaHVAC",
+"text": "Intelligent HVAC Energy Optimization via AlphaGo Zero-Style Reinforcement Learning",
+"url": "https://github.com/PAWANPAHUNE/AIFA-Course-Project-AlphaHVAC-",
+"x": 0.019,
+"y": 0.8367
+},
+{
+"repo": "AlphaHVAC",
+"heading": "Overview",
+"text": "AlphaHVAC applies the AlphaGo Zero planning framework to the real-world problem of energy optimization in HVAC (Heating, Ventilation, and Air Conditioning) systems. The agent controls a Variable Air Volume (VAV) damper in 2.5% increments, learning through iterative self-play to minimize energy consumption while maintaining thermal comfort.",
+"url": "https://github.com/PAWANPAHUNE/AIFA-Course-Project-AlphaHVAC-",
+"x": 0.0506,
+"y": 0.8444
+},
+{
+"repo": "AlphaHVAC",
+"heading": "Overview",
+"text": "The core hypothesis is that HVAC control is structurally a sequential planning problem: the agent must reason ahead, weigh competing objectives, and improve its own policy over time — exactly the setting for which AlphaGo Zero was designed.",
+"url": "https://github.com/PAWANPAHUNE/AIFA-Course-Project-AlphaHVAC-",
+"x": 0.0152,
+"y": 0.8512
+},
+{
+"repo": "AlphaHVAC",
+"heading": "Motivation",
+"text": "HVAC systems are responsible for 40–60% of total energy consumption in commercial buildings. Rule-based control systems — fixed schedules, PID controllers, static setpoint logic — are neither adaptive nor optimal. Buildings continuously generate rich sensor data that is largely unused for intelligent control.",
+"url": "https://github.com/PAWANPAHUNE/AIFA-Course-Project-AlphaHVAC-",
+"x": 0.0271,
+"y": 0.8211
+},
+{
+"repo": "AlphaHVAC",
+"heading": "Motivation",
+"text": "AlphaHVAC treats this as a Markov Decision Process and learns a policy that trades off thermal comfort against energy waste, guided by real sensor data from Building 90, Room 102.",
+"url": "https://github.com/PAWANPAHUNE/AIFA-Course-Project-AlphaHVAC-",
+"x": 0.0233,
+"y": 0.8397
+},
+{
+"repo": "AlphaHVAC",
+"heading": "Architecture",
+"text": "The system has four components that work together in a self-improving loop.",
+"url": "https://github.com/PAWANPAHUNE/AIFA-Course-Project-AlphaHVAC-",
+"x": 0.0675,
+"y": 0.8482
+},
+{
+"repo": "AlphaHVAC",
+"heading": "Data-Driven Environment",
+"text": "HVACEnv wraps the real building sensor dataset. The agent's damper action modifies airflow proportionally against the historical baseline, so the environment reflects real building physics rather than a simplified simulation.",
+"url": "https://github.com/PAWANPAHUNE/AIFA-Course-Project-AlphaHVAC-",
+"x": 0.0732,
+"y": 0.8237
+},
+{
+"repo": "AlphaHVAC",
+"heading": "Data-Driven Environment",
+"text": "Where: temp_error = |room_temp - setpoint| in normalized space energy = adjusted_airflow × thermal_signal smooth_penalty = 0.1 × |current_damper - prev_damper| λ = 0.85 (energy penalty weight) action_shaping provides context-specific bonuses and penalties",
+"url": "https://github.com/PAWANPAHUNE/AIFA-Course-Project-AlphaHVAC-",
+"x": 0.0803,
+"y": 0.8112
+},
+{
+"repo": "AlphaHVAC",
+"heading": "Data-Driven Environment",
+"text": "Room comfortable + energy wasteful, Action: DECREASE (0), Reward adjustment: +0.50. Room comfortable + energy wasteful, Action: INCREASE (2), Reward adjustment: -0.50. Room uncomfortable, Action: INCREASE (2), Reward adjustment: +0.30. Room uncomfortable, Action: DECREASE (0), Reward adjustment: -0.30. Room comfortable + energy low, Action: HOLD (1), Reward adjustment: +0.10.",
+"url": "https://github.com/PAWANPAHUNE/AIFA-Course-Project-AlphaHVAC-",
+"x": 0.0829,
+"y": 0.814
+},
+{
+"repo": "AlphaHVAC",
+"heading": "Data-Driven Environment",
+"text": "The thresholds for \"comfortable\" and \"wasteful\" are calibrated at the median of the actual data distribution, ensuring roughly equal firing rates across all three shaping conditions.",
+"url": "https://github.com/PAWANPAHUNE/AIFA-Course-Project-AlphaHVAC-",
+"x": 0.0532,
+"y": 0.8053
+},
+{
+"repo": "AlphaHVAC",
+"heading": "Neural Network — AlphaThermalNet",
+"text": "A dual-headed network that learns both policy and value simultaneously.",
+"url": "https://github.com/PAWANPAHUNE/AIFA-Course-Project-AlphaHVAC-",
+"x": 0.005,
+"y": 0.8634
+},
+{
+"repo": "AlphaHVAC",
+"heading": "Neural Network — AlphaThermalNet",
+"text": "Design choices: LayerNorm instead of BatchNorm — works correctly at batch size 1, which occurs during every MCTS inference call LeakyReLU(0.01) — prevents dead neurons from zero-centered normalized inputs Dropout(0.2) — regularization against overfitting to a small real-world dataset Separate sub-networks for each head — allows policy and value to specialize independently",
+"url": "https://github.com/PAWANPAHUNE/AIFA-Course-Project-AlphaHVAC-",
+"x": 0.0025,
+"y": 0.8549
+},
+{
+"repo": "AlphaHVAC",
+"heading": "Monte Carlo Tree Search",
+"text": "Where: Q(s,a) — average value of child node (from value head) P(s,a) — policy prior from neural network N(s) — parent visit count N(s,a) — child visit count c_puct — exploration constant, annealed from 2.0 → 1.0 over training",
+"url": "https://github.com/PAWANPAHUNE/AIFA-Course-Project-AlphaHVAC-",
+"x": 0.0,
+"y": 0.8704
+},
+{
+"repo": "AlphaHVAC",
+"heading": "Monte Carlo Tree Search",
+"text": "Dirichlet noise (α = 0.3, ε = 0.25) is added to root priors during training to ensure exploration. MCTS is used to select actions during rollout; policy training targets are generated from direct reward comparison (see Training section).",
+"url": "https://github.com/PAWANPAHUNE/AIFA-Course-Project-AlphaHVAC-",
+"x": 0.0094,
+"y": 0.8735
+},
+{
+"repo": "AlphaHVAC",
+"heading": "Iterative Self-Play Training Loop",
+"text": "With only 3 actions, MCTS visit counts are near-uniform by construction — the PUCT formula forces all 3 branches to be visited roughly equally when N is small. Training the policy on [0.33, 0.33, 0.33] targets produces a random policy.",
+"url": "https://github.com/PAWANPAHUNE/AIFA-Course-Project-AlphaHVAC-",
+"x": 0.0121,
+"y": 0.8777
+},
+{
+"repo": "AlphaHVAC",
+"heading": "Iterative Self-Play Training Loop",
+"text": "Instead, the reward difference between actions (up to 1.0 with shaping) is converted to a soft one-hot target via softmax at temperature 5.0, creating a genuine training signal that breaks the random policy trap.",
+"url": "https://github.com/PAWANPAHUNE/AIFA-Course-Project-AlphaHVAC-",
+"x": 0.0423,
+"y": 0.8672
+},
+{
+"repo": "AlphaHVAC",
+"heading": "Dataset",
+"text": "Source, Value: Building 90, Room 102 — real building automation system. Period, Value: April 2021. Frequency, Value: 1-minute intervals. Total rows, Value: ~5,747. Train rows, Value: 4,022 (70%). Test rows, Value: 1,724 (30%). Split method, Value: Chronological — no data leakage.",
+"url": "https://github.com/PAWANPAHUNE/AIFA-Course-Project-AlphaHVAC-",
+"x": 0.1025,
+"y": 0.827
+},
+{
+"repo": "AlphaHVAC",
+"heading": "Dataset",
+"text": "room_temp, Description: Indoor air temperature. thermostat_outside_temp, Description: Outdoor temperature. damper_position, Description: VAV damper opening (0 = closed, 1 = fully open). airflow_current, Description: Measured airflow through the VAV box. supply_discharge_temp, Description: Temperature of supply air. clg_signal, Description: Cooling demand signal. htg_signal, Description: Heating demand signal. htg_valve_position, Description: Heating valve position. htg_clg_mode, Description: Binary: 1 = heating, 0 = cooling.",
+"url": "https://github.com/PAWANPAHUNE/AIFA-Course-Project-AlphaHVAC-",
+"x": 0.1126,
+"y": 0.8179
+},
+{
+"repo": "AlphaHVAC",
+"heading": "Dataset",
+"text": "setpoint, Description: Active setpoint based on mode. thermal_signal, Description: Active demand signal based on mode. hour_of_day, Description: Hour normalized to [0, 1]. day_of_week, Description: Day normalized to [0, 1]. room_temp_lag1, Description: Previous timestep room temperature. damper_lag1, Description: Previous timestep damper position.",
+"url": "https://github.com/PAWANPAHUNE/AIFA-Course-Project-AlphaHVAC-",
+"x": 0.1186,
+"y": 0.8081
+},
+{
+"repo": "AlphaHVAC",
+"heading": "Dataset",
+"text": "Normalization: RobustScaler (median + IQR) with values clipped to [-3, 3]. RobustScaler is used instead of MinMaxScaler because building sensor data contains outliers from equipment faults and sensor noise.",
+"url": "https://github.com/PAWANPAHUNE/AIFA-Course-Project-AlphaHVAC-",
+"x": 0.0935,
+"y": 0.8009
+},
+{
+"repo": "AlphaHVAC",
+"heading": "Results",
+"text": "To add your actual result graphs here, see the How to Add Graphs section below.",
+"url": "https://github.com/PAWANPAHUNE/AIFA-Course-Project-AlphaHVAC-",
+"x": 0.1316,
+"y": 0.8337
+},
+{
+"repo": "AlphaHVAC",
+"heading": "Diagnostic: Policy Loss During Training",
+"text": "This plot shows: (1) energy consumption baseline vs model with green savings area, (2) damper position over time, (3) action scatter plot colored by action type, (4) temperature deviation comparison.",
+"url": "https://github.com/PAWANPAHUNE/AIFA-Course-Project-AlphaHVAC-",
+"x": 0.0776,
+"y": 0.8304
+},
+{
+"repo": "AlphaHVAC",
+"heading": "Requirements",
+"text": "The code does not require a GPU. Training on CPU takes approximately 2–4 hours depending on the simulation schedule. For GPU acceleration, no code changes are needed — PyTorch will automatically use CUDA if available. For TPU acceleration, replace optimizer.step() with xm.optimizer_step(optimizer) and add xm.mark_step() after each batch.",
+"url": "https://github.com/PAWANPAHUNE/AIFA-Course-Project-AlphaHVAC-",
+"x": 0.0398,
+"y": 0.8597
+},
+{
+"repo": "Freight rates",
+"heading": "Freight rate prediction",
+"text": "Predicts the posted rate of truckload shipments for November and December 2025 from January to October data.",
+"url": "https://github.com/PAWANPAHUNE/freight-rate-prediction",
+"x": 0.6016,
+"y": 0.2095
+},
+{
+"repo": "Freight rates",
+"heading": "Freight rate prediction",
+"text": "Predictions for all 12,000 validation loads, File: validation_predictions.csv. Filled December inputs, File: data/december_chart_inputs.csv. December chart from score.py, File: scorer_results/candidate_december.png. Report, File: report/freight_rate_report.pdf.",
+"url": "https://github.com/PAWANPAHUNE/freight-rate-prediction",
+"x": 0.6232,
+"y": 0.2122
+},
+{
+"repo": "Freight rates",
+"heading": "Results",
+"text": "Mean over four forward-in-time folds (train up to a month, test on the next two).",
+"url": "https://github.com/PAWANPAHUNE/freight-rate-prediction",
+"x": 0.6139,
+"y": 0.2177
+},
+{
+"repo": "Freight rates",
+"heading": "Results",
+"text": "Median by equipment and distance, MAE: $98, MAPE: 4.28%. Boosted trees with the date, MAE: $68, MAPE: 2.84%. Time-aware ridge (final), MAE: $36, MAPE: 1.51%. Ridge plus boosted residuals, MAE: $35, MAPE: 1.48%.",
+"url": "https://github.com/PAWANPAHUNE/freight-rate-prediction",
+"x": 0.599,
+"y": 0.226
+},
+{
+"repo": "Freight rates",
+"heading": "Results",
+"text": "These exclude the roughly 1.4% of test rates that are implausible (several times too high or low). Counting them, the final model's MAE is $89. Full tables are in results/ and the report.",
+"url": "https://github.com/PAWANPAHUNE/freight-rate-prediction",
+"x": 0.6104,
+"y": 0.2225
+},
+{
+"repo": "Freight rates",
+"heading": "Approach",
+"text": "Target: log rate per mile. Features: splines of distance and weight, equipment, weekday, market_index, a smooth effect over the map (so cities unseen in training get a value), a linear trend, and a rise in the last month of each quarter, per equipment type. Robustness: implausible rates are removed by refitting until large residuals are excluded.",
+"url": "https://github.com/PAWANPAHUNE/freight-rate-prediction",
+"x": 0.5961,
+"y": 0.2292
+},
+{
+"repo": "Freight rates",
+"heading": "Approach",
+"text": "Cleaning: negative weights are sign errors; missing weight gets the training median and a flag; missing market_index gets the median of the same date. Excluded: quote_signal. Its relationship flips sign from month to month and is absent in November and December. It improves a random split and usually hurts forward-in-time tests.",
+"url": "https://github.com/PAWANPAHUNE/freight-rate-prediction",
+"x": 0.6183,
+"y": 0.2328
+},
+{
+"repo": "Freight rates",
+"heading": "Limitations",
+"text": "The quarter-end rise is learned from three quarter ends and applied to December. No holiday effect is modelled. The trend is extrapolated two months. Implausible rates cannot be predicted.",
+"url": "https://github.com/PAWANPAHUNE/freight-rate-prediction",
+"x": 0.6067,
+"y": 0.2148
+}
+]

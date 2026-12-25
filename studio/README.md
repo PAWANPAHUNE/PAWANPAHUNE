@@ -1,12 +1,19 @@
 # Studio
 
-Source for the 3D scenes in `../assets`. Each scene is a pure function of time, so every frame is reproducible.
+Source of the scenes in `../assets`. Every scene is made of the same 84,128 points: one for each passage in the knowledge bases of [ControlPlane.ai](https://github.com/PAWANPAHUNE/ControlPlane_AI). Each scene is a pure function of time, so every frame can be reproduced.
 
-- `engine.js`: offline renderer. Averages about 20 passes per frame with moved lights for soft shadows, then adds bloom.
-- `hero.js`: the name. Rapier simulates the balls against the exact shape of the letters.
-- `plane.js`: ControlPlane.ai as a sorting machine. `tiles.js`: internships and projects. `desk.js`, `claim.js`: the audit desk.
-- `graphics.py`: the link buttons (`pip install fonttools brotli uharfbuzz`, then `python graphics.py ../assets`).
+- `cloud.npy`, `labels.npy`: where each passage sits (a 3D UMAP of its embedding) and which knowledge base it comes from.
+- `shapes.py`: turns the points into the name, the internships and the projects. Writes `shapes/*.bin`.
+- `engine.js`: the WebGL2 renderer. Light adds up in floating point, with depth of field, motion blur from 6 to 12 moments per frame, and a mode that draws ink on white.
+- `scenes.js`: what happens in each scene. `render.cjs`: records it in Chrome.
+- `render-all.sh`: records every scene in both themes and encodes looping AVIF files.
 
-Render: `npm install && npx playwright install chromium`, then `node shoot.mjs hero desktop 20 out/frames` or `./enc.sh tiles:foliox desktop 20 foliox 60` for a finished loop (needs `img2webp`).
+Run, from this folder, with ffmpeg (libsvtav1), Chrome and Node installed:
 
-Fonts: Bricolage Grotesque and Geist, both under the SIL Open Font License.
+```bash
+npm install playwright-core && pip install numpy pillow
+mkdir -p shapes && python shapes.py
+PW="$PWD/node_modules/playwright-core" OUT=out ./render-all.sh
+```
+
+Fonts: Archivo and Host Grotesk, both under the SIL Open Font License.

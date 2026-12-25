@@ -1,0 +1,11 @@
+// node render.cjs scene dark|light width out [--stills t1,t2]
+const http=require('http'),fs=require('fs'),path=require('path'),{spawn}=require('child_process');const pw=require(process.env.PW);
+const[scene,mode,w,out,st]=process.argv.slice(2);const fps=+(process.env.FPS||20),sub=+(process.env.SUB||10);
+setTimeout(()=>{console.log('WATCHDOG',scene,mode);process.exit(2)},+(process.env.MAXS||60)*1000).unref();
+(async()=>{const src=fs.readFileSync(__dirname+'/scenes.js','utf8');const tmp=__dirname+'/.s'+process.pid+'.mjs';fs.writeFileSync(tmp,src);const{scenes}=await import(tmp);fs.unlinkSync(tmp);const s=scenes[scene];const W=+w,H=Math.round(W*s.h/s.w);
+ const times=st?st.split(',').map(Number):Array.from({length:Math.round(s.dur*fps)},(_,i)=>i/fps);
+ const enc=st?[out+'_%02d.png']:['-c:v','ffv1','-pix_fmt','gbrp',out+'.mkv'];
+ const ff=spawn('ffmpeg',['-v','error','-y','-f','rawvideo','-pix_fmt','rgba','-s',`${W}x${H}`,'-r',fps,'-i','-',...enc],{stdio:['pipe','inherit','inherit']});
+ const srv=http.createServer((q,r)=>{if(q.method==='POST'){const c=[];q.on('data',d=>c.push(d));q.on('end',()=>{const b=Buffer.concat(c);ff.stdin.write(b,()=>r.end('ok'))})}else{const f=path.join(__dirname,q.url==='/'?'index.html':decodeURIComponent(q.url.split('?')[0]));fs.readFile(f,(e,d)=>{if(e){r.statusCode=404;return r.end()}r.setHeader('content-type',f.endsWith('.js')?'text/javascript':f.endsWith('.html')?'text/html':'application/octet-stream');r.end(d)})}}).listen(0,'127.0.0.1');
+ await new Promise(r=>srv.on('listening',r));const b=await pw.chromium.launch({channel:'chrome',args:['--use-angle=metal','--enable-gpu','--ignore-gpu-blocklist']});const p=await b.newPage();p.on('console',m=>console.log('>',m.text()));p.on('pageerror',e=>console.log('ERR',e.message||e));
+ const t0=Date.now();await p.goto(`http://127.0.0.1:${srv.address().port}/`);await p.waitForFunction('window.ready',{timeout:15000});await p.evaluate(o=>go(o),{scene,light:mode==='light',w:W,times,fps,sub});await b.close();ff.stdin.end();await new Promise(r=>ff.on('close',r));srv.close();console.log(scene,mode,times.length,'frames',((Date.now()-t0)/1000).toFixed(1)+'s')})().catch(e=>{console.log('FAIL',e);process.exit(1)})

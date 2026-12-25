@@ -1,65 +1,64 @@
-// Offline studio renderer: every frame is the average of many renders with moved lights,
-// so shadows and corners are soft like a real photo set. Same samples each frame = stable pixels.
-import * as THREE from 'three';
-import {SVGLoader} from 'three/addons/loaders/SVGLoader.js';
-import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
-export {THREE,RoundedBoxGeometry};
-export const C={navy:'#0a1336',deep:'#060c26',cobalt:'#1d3bff',sky:'#6f9bff',yellow:'#ffc81a',white:'#f3f6ff',red:'#ff3d5e',green:'#23d98b',amber:'#ff9d2e',ink:'#0b0e17'};
-export const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),lerp=(a,b,x)=>a+(b-a)*x,out=x=>1-Math.pow(1-cl(x),4),
- io=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},ss=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)},
- mod=(a,n)=>((a%n)+n)%n,TAU=Math.PI*2;
-export const rng=s=>()=>(s=(s*16807)%2147483647)/2147483647;
-export const mat=(color,o={})=>new THREE.MeshPhysicalMaterial({color,roughness:.42,clearcoat:.55,clearcoatRoughness:.25,...o});
-export const wallMat=(c='#0b1440')=>new THREE.MeshPhysicalMaterial({color:c,roughness:1,specularIntensity:.15,envMapIntensity:.12});
-export const chrome=(c='#dfe7ff',r=.12)=>new THREE.MeshPhysicalMaterial({color:c,metalness:1,roughness:r,envMapIntensity:1.6});
-export const glow=(color,k=1.6)=>new THREE.MeshStandardMaterial({color,emissive:color,emissiveIntensity:k,roughness:.35});
-export const glass=(color='#bcd0ff',opacity=.16)=>new THREE.MeshPhysicalMaterial({color,transparent:true,opacity,roughness:.06,clearcoat:1,clearcoatRoughness:.03,depthWrite:false,side:THREE.DoubleSide,envMapIntensity:2.2});
-export const mesh=(g,m,x=0,y=0,z=0,o={})=>{const k=new THREE.Mesh(g,m);k.position.set(x,y,z);const tr=[m].flat()[0].transparent;k.castShadow=!tr;k.receiveShadow=!tr;Object.assign(k,o);return k};
-export const box=(w,h,d,r=.08)=>new RoundedBoxGeometry(w,h,d,4,Math.min(r,w/2.01,h/2.01,d/2.01));
-let G;export async function assets(){G??=await (await fetch('glyphs.json')).json();await Promise.all(['100px BC','500 40px Geist','650 40px Geist'].map(f=>document.fonts.load(f)))}
-const L=new SVGLoader();
-export function word(s,size,depth,m,{track=0,bevel=.03}={}){const g=new THREE.Group(),k=size/G.upem;let x=0;g.letters=[];
- for(const c of s){const [d,w]=G.g[c];if(d){const sh=L.parse(`<svg xmlns="http://www.w3.org/2000/svg"><path d="${d}"/></svg>`).paths.flatMap(p=>SVGLoader.createShapes(p));
-  // font outlines have y up already, SVGLoader keeps coordinates as written
-  const geo=new THREE.ExtrudeGeometry(sh,{depth:depth/k,bevelEnabled:bevel>0,bevelSize:bevel/k,bevelThickness:bevel/k,bevelSegments:4,curveSegments:10});geo.scale(k,k,k);
-  const q=mesh(geo,m,x,0,0);q.char=c;g.add(q);g.letters.push(q)}x+=w*k+track*size}
- g.width=x-track*size;return g}
-// flat text printed on a surface
-export function print(w,h,px,draw){const c=document.createElement('canvas');c.width=Math.round(w*px);c.height=Math.round(h*px);const g=c.getContext('2d');g.scale(px,px);draw(g,w,h);
- const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=16;t.generateMipmaps=true;
- const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({map:t,transparent:true,depthWrite:false,toneMapped:false}));m.userData.redraw=f=>{g.clearRect(0,0,w,h);f(g,w,h);t.needsUpdate=true};return m}
-function envMap(R){const s=new THREE.Scene();s.background=new THREE.Color('#1a2550');const add=(w,h,x,y,z,c,k)=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({color:new THREE.Color(c).multiplyScalar(k),side:2}));m.position.set(x,y,z);m.lookAt(0,0,0);s.add(m)};
- add(7,3,-4,7,5,'#fff',9);add(1.2,9,8,2,3,'#cfe0ff',7);add(9,1,0,-6,6,'#4a6bff',3);add(3,3,-8,0,2,'#6f8cff',3);
- const p=new THREE.PMREMGenerator(R);return p.fromScene(s,.02).texture}
-export function studio({w,h,view,center=[0,0,0],az=0,el=0,N=20,key=[-5,9,8],keyI=2.1,domeI=1.5,ambI=.25,reach=14,bg=C.navy,bloom=.55,up=[0,1,0],dome='y',soft=.16,ob=null}){
- document.body.style.cssText=`margin:0;width:${w}px;height:${h}px;overflow:hidden;background:${bg}`;
- const R=new THREE.WebGLRenderer({antialias:false,preserveDrawingBuffer:true,powerPreference:'high-performance'});R.setPixelRatio(1);R.setSize(w,h);R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFShadowMap;R.toneMapping=THREE.NoToneMapping;document.body.append(R.domElement);R.domElement.style.display='block';
- const scene=new THREE.Scene();scene.background=new THREE.Color(bg);scene.environment=envMap(R);scene.environmentIntensity=.55;
- const vw=view,vh=view*h/w,cam=new THREE.OrthographicCamera(-vw/2,vw/2,vh/2,-vh/2,.1,200),c=new THREE.Vector3(...center);
- // oblique view: the wall and every front face stay undistorted, depth slides down and right
- // tell the shaders where the oblique viewer really is, or surfaces facing up go black
- if(ob){const v=new THREE.Vector3(-ob[0],ob[1],1).normalize(),g=`isOrthographic ) ? vec3( ${v.toArray().map(x=>x.toFixed(4)).join(', ')} )`;for(const k in THREE.ShaderChunk)THREE.ShaderChunk[k]=THREE.ShaderChunk[k].replaceAll('isOrthographic ) ? vec3( 0, 0, 1 )',g)}
- const SH=new THREE.Matrix4();if(ob){const zc=60-0;SH.set(1,0,ob[0],ob[0]*zc,0,1,-ob[1],-ob[1]*zc,0,0,1,0,0,0,0,1)}
- const D=60;cam.position.set(c.x+D*Math.sin(az)*Math.cos(el),c.y+D*Math.sin(el),c.z+D*Math.cos(az)*Math.cos(el));cam.up.set(...up);cam.lookAt(c);
- const mk=()=>{const l=new THREE.DirectionalLight('#fff',1);l.castShadow=true;Object.assign(l.shadow.camera,{left:-reach,right:reach,top:reach,bottom:-reach,near:1,far:90});l.shadow.mapSize.set(2048,2048);l.shadow.bias=-.0004;l.shadow.normalBias=.02;l.target.position.copy(c);scene.add(l,l.target);return l};
- const K=mk(),A=mk();A.color.set('#c9d6ff');scene.add(new THREE.AmbientLight('#5c78ff',ambI));
- const halton=(i,b)=>{let f=1,r=0;while(i>0){f/=b;r+=f*(i%b);i=Math.floor(i/b)}return r};
- const kd=new THREE.Vector3(...key).normalize(),S=[];for(let i=1;i<=N;i++){const a=halton(i,2),b=halton(i,3),e=halton(i,5),f=halton(i,7);
-  const r=Math.sqrt(a)*soft,th=b*TAU,kv=kd.clone().add(new THREE.Vector3(r*Math.cos(th),r*Math.sin(th)*.6,r*Math.sin(th)*.6)).normalize();
-  const z=Math.sqrt(1-e*.92),s=Math.sqrt(1-z*z),p=f*TAU,dv=dome==='y'?new THREE.Vector3(s*Math.cos(p),z,s*Math.sin(p)):new THREE.Vector3(s*Math.cos(p),s*Math.sin(p)*.8+.25,z).normalize();
-  S.push([halton(i,2)-.5,halton(i,3)-.5,kv,dv])}
- const o={type:THREE.HalfFloatType,colorSpace:THREE.LinearSRGBColorSpace},rt=new THREE.WebGLRenderTarget(w,h,o),acc=new THREE.WebGLRenderTarget(w,h,{...o,type:THREE.FloatType,depthBuffer:false}),bw=w>>2,bh=h>>2,b1=new THREE.WebGLRenderTarget(bw,bh,o),b2=new THREE.WebGLRenderTarget(bw,bh,o);
- R.getContext().getExtension('EXT_float_blend');
- const qs=new THREE.Scene(),qc=new THREE.OrthographicCamera(-1,1,1,-1,0,1),q=new THREE.Mesh(new THREE.PlaneGeometry(2,2));q.frustumCulled=false;qs.add(q);
- const vs='varying vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0.,1.);}',sh=(f,u,x={})=>new THREE.ShaderMaterial({vertexShader:vs,fragmentShader:'varying vec2 v;'+f,uniforms:u,depthTest:false,depthWrite:false,...x});
- const add=sh('uniform sampler2D t;uniform float k;void main(){gl_FragColor=vec4(min(texture2D(t,v).rgb,vec3(6.))*k,1.);}',{t:{value:rt.texture},k:{value:1/N}},{blending:THREE.CustomBlending,blendSrc:THREE.OneFactor,blendDst:THREE.OneFactor,transparent:true});
- const bright=sh('uniform sampler2D t;void main(){vec3 c=texture2D(t,v).rgb;float l=max(c.r,max(c.g,c.b));gl_FragColor=vec4(c*smoothstep(1.12,1.9,l),1.);}',{t:{value:acc.texture}});
- const blur=sh('uniform sampler2D t;uniform vec2 d;void main(){vec3 s=vec3(0.);float w=0.;for(int i=-12;i<=12;i++){float g=exp(-float(i*i)/40.);s+=texture2D(t,v+d*float(i)).rgb*g;w+=g;}gl_FragColor=vec4(s/w,1.);}',{t:{value:null},d:{value:new THREE.Vector2()}});
- const fin=sh('uniform sampler2D t,b;uniform float k;vec3 o(vec3 c){return mix(c*12.92,1.055*pow(max(c,vec3(0.)),vec3(1./2.4))-.055,step(.0031308,c));}void main(){vec3 c=texture2D(t,v).rgb+max(texture2D(b,v).rgb*k-.022,0.);c=mix(c,.82+.18*(1.-exp(-(c-.82)/.18*.7)),step(.82,c));gl_FragColor=vec4(o(clamp(c,0.,1.)),1.);}',{t:{value:acc.texture},b:{value:b1.texture},k:{value:bloom}});
- const pass=(m,t)=>{q.material=m;R.setRenderTarget(t);R.render(qs,qc)};
- const render=()=>{R.setRenderTarget(acc);R.setClearColor(0,1);R.clear();
-  for(const [jx,jy,kv,dv] of S){cam.setViewOffset(w,h,jx,jy,w,h);if(ob){cam.projectionMatrix.multiply(SH);cam.projectionMatrixInverse.copy(cam.projectionMatrix).invert()}K.position.copy(c).addScaledVector(kv,40);A.position.copy(c).addScaledVector(dv,40);K.intensity=keyI;A.intensity=domeI;
-   R.autoClear=true;R.setRenderTarget(rt);R.render(scene,cam);R.autoClear=false;pass(add,acc)}
-  R.autoClear=true;pass(bright,b1);for(const r of [.8,1.3]){blur.uniforms.t.value=b1.texture;blur.uniforms.d.value.set(r/bw,0);pass(blur,b2);blur.uniforms.t.value=b2.texture;blur.uniforms.d.value.set(0,r/bh);pass(blur,b1)}
-  pass(fin,null)};
- return {scene,cam,R,render,vw,vh}}
+// One cloud of points, rendered as light (dark theme) or ink (light theme).
+const V=`#version 300 es
+precision highp float;
+layout(location=0) in vec3 a; layout(location=1) in vec3 b; layout(location=2) in vec3 ca; layout(location=3) in vec3 cb; layout(location=4) in vec4 s;
+uniform mat4 view; uniform vec2 proj; uniform float u,time,focus,aper,px,spread,swirl,drift,size; uniform vec3 sweep; uniform vec4 pulse; uniform vec3 pulseCol;
+out vec3 col; out float w;
+vec3 h(vec3 p){return vec3(sin(p.y*1.7+time*.5)+cos(p.z*1.3),sin(p.z*1.5+time*.4)+cos(p.x*1.9),sin(p.x*1.6+time*.6)+cos(p.y*1.4));}
+void main(){
+  float along=clamp(dot(b,sweep)*.5+.5,0.,1.);
+  float d=mix(s.x,along,length(sweep)>0.?.72:0.);
+  float k=clamp(u*(1.+spread)-d*spread,0.,1.); k=k*k*k*(k*(k*6.-15.)+10.);
+  vec3 p=mix(a,b,k); float mid=sin(3.14159*k);
+  vec3 q=p*1.6+s.yzw*.6; vec3 c=cross(h(q),h(q.yzx*1.3+2.));
+  p+=c*mid*swirl*(.35+s.y)*.16; p+=h(p*2.5+s.yzw*6.)*drift;
+  vec4 v=view*vec4(p,1.); float z=max(-v.z,.05);
+  gl_Position=vec4(v.x*proj.x,v.y*proj.y,(z-10.)/10.*z*.1,z);
+  float r=size*px*(.7+.6*s.z)/z; float coc=abs(z-focus)/z*aper*px; float R=sqrt(r*r+coc*coc);
+  float RR=clamp(R,.85,60.); gl_PointSize=RR*2.*1.6;
+  w=r*r/(RR*RR); col=mix(ca,cb,k);
+  float pd=abs(length(p-pulse.xyz)-pulse.w); col+=pulseCol*exp(-pd*pd*260.)*step(.001,pulse.w);
+}`;
+const F=`#version 300 es
+precision highp float; in vec3 col; in float w; out vec4 o;
+void main(){vec2 q=(gl_PointCoord-.5)*3.2; float r=dot(q,q); if(r>2.56)discard; o=vec4(col*w*exp(-r*1.8),1.);}`;
+const Q=`#version 300 es
+in vec2 p; out vec2 uv; void main(){uv=p*.5+.5; gl_Position=vec4(p,0.,1.);}`;
+const B=`#version 300 es
+precision highp float; in vec2 uv; uniform sampler2D t; uniform vec2 d; out vec4 o;
+void main(){vec3 c=vec3(0.);float n=0.;for(int i=-9;i<=9;i++){float g=exp(-float(i*i)/28.);c+=texture(t,uv+d*float(i)).rgb*g;n+=g;}o=vec4(c/n,1.);}`;
+const R=`#version 300 es
+precision highp float; in vec2 uv; uniform sampler2D t,b1,b2; uniform vec3 bg; uniform float light,expo,bloom; uniform vec2 edge; uniform vec4 mask; out vec4 o;
+void main(){vec3 c=texture(t,uv).rgb+bloom*(texture(b1,uv).rgb*.6+texture(b2,uv).rgb*.7); c*=expo;
+ vec2 e=smoothstep(vec2(0.),edge,uv)*smoothstep(vec2(0.),edge,1.-uv); c*=e.x*e.y; c*=mix(1.,smoothstep(mask.x,mask.y,uv.x),mask.z); c*=mix(1.,smoothstep(mask.x,mask.y,uv.y)*(1.-smoothstep(.72,.84,uv.y)),mask.w);
+ vec3 x; if(light>.5){x=bg*exp(-c);} else {float l=max(c.r,max(c.g,c.b)); vec3 h=c+max(l-2.6,0.)*.10; vec3 m=1.-exp(-h); x=1.-(1.-bg)*(1.-m);} o=vec4(x,1.);}`;
+const M={
+ look(e,c,up=[0,1,0]){const n=v=>{const l=Math.hypot(...v);return v.map(x=>x/l)},x=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],d=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+  const f=n([e[0]-c[0],e[1]-c[1],e[2]-c[2]]),s=n(x(up,f)),u=x(f,s);return new Float32Array([s[0],u[0],f[0],0,s[1],u[1],f[1],0,s[2],u[2],f[2],0,-d(s,e),-d(u,e),-d(f,e),1])}};
+export async function boot(cv,W,H,light){
+ cv.width=W;cv.height=H;const g=cv.getContext('webgl2',{preserveDrawingBuffer:true,antialias:false,alpha:false});
+ if(!g.getExtension('EXT_color_buffer_float'))throw'no float';g.getExtension('EXT_float_blend');g.getExtension('OES_texture_float_linear');
+ const sh=(t,s)=>{const x=g.createShader(t);g.shaderSource(x,s);g.compileShader(x);if(!g.getShaderParameter(x,g.COMPILE_STATUS))throw g.getShaderInfoLog(x);return x};
+ const pr=(a,b)=>{const p=g.createProgram();g.attachShader(p,sh(g.VERTEX_SHADER,a));g.attachShader(p,sh(g.FRAGMENT_SHADER,b));if(a===Q)g.bindAttribLocation(p,0,'p');g.linkProgram(p);if(!g.getProgramParameter(p,g.LINK_STATUS))throw g.getProgramInfoLog(p);const c={};return{p,u:n=>c[n]??=g.getUniformLocation(p,n)}};
+ const P=pr(V,F),BL=pr(Q,B),RS=pr(Q,R);
+ const tex=(w,h)=>{const t=g.createTexture();g.bindTexture(g.TEXTURE_2D,t);g.texImage2D(g.TEXTURE_2D,0,g.RGBA16F,w,h,0,g.RGBA,g.HALF_FLOAT,null);for(const[k,v]of[[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D,k,v);const f=g.createFramebuffer();g.bindFramebuffer(g.FRAMEBUFFER,f);g.framebufferTexture2D(g.FRAMEBUFFER,g.COLOR_ATTACHMENT0,g.TEXTURE_2D,t,0);return{t,f,w,h}};
+ const main=tex(W,H),q=[0,1].map(()=>tex(W>>2,H>>2)),e=[0,1].map(()=>tex(W>>4,H>>4));
+ const vq=g.createVertexArray();g.bindVertexArray(vq);const bq=g.createBuffer();g.bindBuffer(g.ARRAY_BUFFER,bq);g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);g.enableVertexAttribArray(0);g.vertexAttribPointer(0,2,g.FLOAT,false,0,0);
+ const vp=g.createVertexArray(),bufs={};let N=0;
+ const load=async n=>{const d=new Float32Array(await(await fetch(`shapes/${n}.bin`)).arrayBuffer());N=d.length/9;const mk=x=>{const b=g.createBuffer();g.bindVertexArray(null);g.bindBuffer(g.ARRAY_BUFFER,b);g.bufferData(g.ARRAY_BUFFER,x,g.STATIC_DRAW);return b};const pos=d.subarray(0,N*3),dk=d.subarray(N*3,N*6),lt=d.subarray(N*6);bufs[n]={p:mk(pos),c:mk(light?lt:dk)}};
+ let sb;const seed=()=>{let x=7;const r=()=>(x=(x*1664525+1013904223)>>>0)/4294967296;const s=new Float32Array(N*4).map(r);g.bindVertexArray(null);sb=g.createBuffer();g.bindBuffer(g.ARRAY_BUFFER,sb);g.bufferData(g.ARRAY_BUFFER,s,g.STATIC_DRAW)};
+ const at=(i,b,n)=>{g.bindBuffer(g.ARRAY_BUFFER,b);g.enableVertexAttribArray(i);g.vertexAttribPointer(i,n,g.FLOAT,false,0,0)};
+ const quad=(pg,dst,tx)=>{g.bindFramebuffer(g.FRAMEBUFFER,dst?dst.f:null);g.viewport(0,0,dst?dst.w:W,dst?dst.h:H);g.disable(g.BLEND);tx.forEach((t,i)=>{g.activeTexture(g.TEXTURE0+i);g.bindTexture(g.TEXTURE_2D,t.t)});g.bindVertexArray(vq);g.drawArrays(g.TRIANGLES,0,3)};
+ return{load,seed,frame(fn,t,dt,sub){
+  g.bindFramebuffer(g.FRAMEBUFFER,main.f);g.viewport(0,0,W,H);g.clearColor(0,0,0,0);g.clear(g.COLOR_BUFFER_BIT);g.enable(g.BLEND);g.blendFunc(g.ONE,g.ONE);g.useProgram(P.p);
+  let S;for(let i=0;i<sub;i++){S=fn(t+dt*(i/sub-.5)*.8);g.bindVertexArray(vp);const A=bufs[S.a],Bb=bufs[S.b];at(0,A.p,3);at(1,Bb.p,3);at(2,A.c,3);at(3,Bb.c,3);at(4,sb,4);
+   const f=1/Math.tan((S.fov??30)*Math.PI/360);g.uniform2f(P.u('proj'),f*H/W,f);g.uniformMatrix4fv(P.u('view'),false,M.look(S.eye,S.at??[0,0,0]));
+   const U={u:S.u,time:S.time??0,focus:S.focus??Math.hypot(...S.eye),aper:S.aper??0,px:H*f/2,spread:S.spread??.8,swirl:S.swirl??1,drift:S.drift??.002,size:S.size??.0032};for(const k in U)g.uniform1f(P.u(k),U[k]);
+   g.uniform3fv(P.u('sweep'),S.sweep??[0,0,0]);g.uniform4fv(P.u('pulse'),S.pulse??[0,0,0,0]);g.uniform3fv(P.u('pulseCol'),S.pulseCol??[0,0,0]);g.drawArrays(g.POINTS,0,N)}
+  const bl=(src,dst,dx,dy)=>{g.useProgram(BL.p);g.uniform2f(BL.u('d'),dx,dy);quad(BL,dst,[src])};
+  bl(main,q[0],1.4/W*4,0);bl(q[0],q[1],0,1.4/H*4);bl(q[1],e[0],1.4/W*16,0);bl(e[0],e[1],0,1.4/H*16);
+  g.useProgram(RS.p);['t','b1','b2'].forEach((n,i)=>g.uniform1i(RS.u(n),i));g.uniform3fv(RS.u('bg'),light?[1,1,1]:[13/255,17/255,23/255]);g.uniform1f(RS.u('light'),light?1:0);g.uniform1f(RS.u('expo'),(S.expo??1)/sub);g.uniform1f(RS.u('bloom'),light?.0:(S.bloom??.10));g.uniform4fv(RS.u('mask'),S.mask??[0,1,0,0]);g.uniform2fv(RS.u('edge'),S.edge??[.06,.09]);
+  quad(RS,null,[main,q[1],e[1]]);return S},
+  read(){const b=new Uint8Array(W*H*4);g.bindFramebuffer(g.FRAMEBUFFER,null);g.readPixels(0,0,W,H,g.RGBA,g.UNSIGNED_BYTE,b);return b}}}
+
+export const cam=(S,W,H)=>{const v=M.look(S.eye,S.at??[0,0,0]),f=1/Math.tan((S.fov??30)*Math.PI/360);return p=>{const q=[0,1,2].map(i=>v[i]*p[0]+v[4+i]*p[1]+v[8+i]*p[2]+v[12+i]);return[W/2+q[0]*f*H/W/-q[2]*W/2,H/2-q[1]*f/-q[2]*H/2]}};

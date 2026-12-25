@@ -1,0 +1,75 @@
+# Someone opens an issue titled "ask: <question>". ask/answer.py searches Pawan's own project pages,
+# replies with the closest passages, and the visitor's light is added to the map in the README.
+name: Ask my work
+
+on:
+  issues:
+    types: [opened]
+
+permissions: {}
+
+jobs:
+  answer:
+    if: startsWith(github.event.issue.title, 'ask:')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    outputs:
+      light: ${{ steps.answer.outputs.light }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install the search
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install --quiet --require-hashes --only-binary :all: -r ask/requirements.txt
+      - name: Search
+        id: answer
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }} # visitor text: only ever read as an environment variable
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+        run: |
+          "$RUNNER_TEMP/venv/bin/python" -m ask.answer "$RUNNER_TEMP"
+          if [ -f "$RUNNER_TEMP/light.json" ]; then echo "light=$(cat "$RUNNER_TEMP/light.json")" >> "$GITHUB_OUTPUT"; fi
+      - name: Reply
+        run: |
+          gh issue comment "$ISSUE" --body-file "$RUNNER_TEMP/reply.md"
+          gh issue close "$ISSUE"
+
+  map:
+    needs: answer
+    if: needs.answer.outputs.light != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    env:
+      LIGHT: ${{ needs.answer.outputs.light }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Add the light to the map
+        run: |
+          printf '%s' "$LIGHT" > "$RUNNER_TEMP/light.json"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Two visitors can ask at once: start again from the newest map until the push goes through.
+          for attempt in 1 2 3 4 5 6; do
+            git fetch --quiet origin main
+            git reset --quiet --hard origin/main
+            python3 -m ask.lightmap "$RUNNER_TEMP/light.json"
+            git add ask/lights.json assets/map-*.svg
+            git diff --cached --quiet && exit 0
+            git commit --quiet -m "chore: add a light to the map"
+            git push --quiet && exit 0
+            sleep $((RANDOM % 5 + attempt))
+          done
+          exit 1

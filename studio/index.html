@@ -1,8 +1,7 @@
-<!doctype html><meta charset="utf-8"><style>
-@font-face{font-family:BC;src:url(fonts/brico-cond.woff2)}@font-face{font-family:Geist;font-weight:100 900;src:url(fonts/geist-latin.woff2)}</style>
-<body><script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/","rapier":"./node_modules/@dimforge/rapier3d-compat/rapier.es.js"}}</script>
-<script type="module">
-import {assets} from './engine.js';const q=new URLSearchParams(location.search);await assets();
-const m=await import('./'+q.get('s')+'.js');const S=await m.default({phone:q.has('phone'),id:q.get('id')});
-window.DUR=S.dur;window.SIZE=S.size;window.STILL=S.still??S.dur*.5;window.seek=S.seek;S.seek(+(q.get('t')||0));window.ready=true;
-</script>
+<!doctype html><style>@font-face{font-family:Ar;src:url(Archivo.ttf);font-weight:100 900;font-stretch:62% 125%}@font-face{font-family:Ho;src:url(HostGrotesk.ttf);font-weight:300 800}</style><canvas id=c></canvas><canvas id=o></canvas><script type=module>
+import{boot,cam}from'./engine.js';import{scenes}from'./scenes.js';
+window.go=async(q)=>{const s=scenes[q.scene],W=q.w,H=Math.round(q.w*s.h/s.w);await Promise.all(['800 40px Ar','600 40px Ho','400 40px Ho'].map(f=>document.fonts.load(f)));
+ const e=await boot(c,W,H,q.light);for(const n of new Set(s.shapes))await e.load(n);e.seed();o.width=W;o.height=H;const x=o.getContext('2d',{willReadFrequently:true});
+ for(let i=0;i<q.times.length;i++){const t=q.times[i];const S=e.frame(t=>s.at(((t%s.dur)+s.dur)%s.dur,q.light),t,1/q.fps,q.sub);x.setTransform(1,0,0,1,0,0);x.globalAlpha=1;x.drawImage(c,0,0);
+  if(s.over){x.scale(W/s.w,W/s.w);s.over(x,t%s.dur,q.light,cam(S,s.w,s.h),S)}
+  await(await fetch('/frame?i='+i,{method:'POST',body:x.getImageData(0,0,W,H).data})).text()}};window.ready=1</script>
