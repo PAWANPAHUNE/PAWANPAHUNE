@@ -13,10 +13,10 @@ import numpy as np
 
 HERE = Path(__file__).parent
 MODEL = "sentence-transformers/all-MiniLM-L6-v2"
-K1, B, RRF, POOL, OWN_WORDS = 1.4, .7, 60, 20, 1.35
+K1, B, RRF, POOL, OWN_WORDS = 1.4, .7, 60, 20, 1.8
 STOP = set("a about an and any are as at be been by can could did do does for from had has have he her him his how i in is it its know "
            "me my of on or pawan she show tell that the their them there they this to use used was were what when where which who why with "
-           "work worked would you your ever experience give good got use using project projects".split())
+           "work worked would you your ever experience give good got use using project projects ship shipped".split())
 
 
 class Hit(NamedTuple):

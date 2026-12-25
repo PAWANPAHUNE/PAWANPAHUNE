@@ -8,7 +8,7 @@ SKIP_HEADINGS = re.compile(
     r"install|quick ?start|getting started|run (it|locally)|usage|prerequisite|contribut|licen[cs]e|table of contents|"
     r"project structure|repository|folder|troubleshoot|acknowledg|references|how to add|deploy your|setup|contact|environment variables|"
     r"future|roadmap|next step|potential|improvement|hyperparameter|evaluation criteria|development history", re.I)
-PLACEHOLDER = re.compile(r"\bTBD\b|\[ \]|coming soon|\$\\?[a-z]|\\mathbf|virtual environment|:$", re.I)  # plans, blanks, formulas
+PLACEHOLDER = re.compile(r"\bTBD\b|\[ \]|coming soon|\$\\?[a-z]|\\mathbf|virtual environment|speedup potential|pioneering|:$", re.I)  # plans, blanks, formulas, promises
 
 
 def plain(text: str) -> str:

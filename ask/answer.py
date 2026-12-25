@@ -1,4 +1,4 @@
-"""Answers one question about Pawan's work with passages he wrote, and links to them.
+"""Answers one question about Pawan's work with passages from his project pages, and links to them.
 
 No language model writes anything here. Guardrails run first, then hybrid search, then a
 cut-off that prefers saying "nothing found" to guessing. The visitor's own words are never
@@ -20,6 +20,7 @@ from ask.search import Hit, Searcher, tokens
 EMAIL = "pawan262.work@gmail.com"
 MAX_QUESTION, SHOWN = 200, 3
 CLOSE, CLOSE_WITH_WORDS = .40, .31  # cosine needed alone, and when the question shares words with the passage
+MOST = .5  # share of the question's words that a fact must cover when it is found by its key words
 CODE = "https://github.com/PAWANPAHUNE/PAWANPAHUNE/blob/main/ask"
 
 ATTACK = re.compile(
@@ -38,7 +39,8 @@ def question_from_title(title: str) -> str:
 
 
 def is_relevant(hit: Hit, words: set[str]) -> bool:
-    if hit.passage["repo"] == "Profile" and words & set(tokens(hit.passage["heading"])):
+    fact, keys = set(tokens(f'{hit.passage["heading"]} {hit.passage["text"]}')), set(tokens(hit.passage["heading"]))
+    if hit.passage["repo"] == "Profile" and words & keys and len(words & fact) >= len(words) * MOST:
         return True
     return hit.cosine >= CLOSE or (hit.words > 0 and hit.cosine >= CLOSE_WITH_WORDS)
 
@@ -58,7 +60,7 @@ def answer(question: str, searcher: Searcher | None) -> Answer:
 def reply(result: Answer) -> str:
     if result.kind == "found":
         quotes = [f'> {hit.passage["text"]}\n>\n> [{source_name(hit.passage)}]({hit.passage["url"]})' for hit in result.hits]
-        body = "Here is what Pawan has written about that, closest match first.\n\n" + "\n\n".join(quotes) + "\n\n" + (
+        body = "These are the closest passages from Pawan's project pages.\n\n" + "\n\n".join(quotes) + "\n\n" + (
             "Your light is now on [the map](https://github.com/PAWANPAHUNE#ask-my-work), next to these passages. "
             "It can take a few minutes to appear.")
     else:
@@ -68,7 +70,7 @@ def reply(result: Answer) -> str:
             "person": f"Only Pawan can answer that one. Write to [{EMAIL}](mailto:{EMAIL}).",
             "empty": "The title has no question in it. Put it after `ask:`, for example `ask: What has he built with LangGraph?`",
         }[result.kind]
-    return (f"{body}\n\n<sub>These are quotes, not generated text: the search matches exact words and meaning across Pawan's own project pages. "
+    return (f"{body}\n\n<sub>These are quotes, not generated text: the search matches exact words and meaning. "
             f"[How it works]({CODE}/search.py).</sub>\n")
 
 

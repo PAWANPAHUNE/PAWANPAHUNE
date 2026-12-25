@@ -17,3 +17,5 @@ PW="$PWD/node_modules/playwright-core" OUT=out ./render-all.sh
 ```
 
 Fonts: Archivo and Host Grotesk, both under the SIL Open Font License.
+
+The picture rules in the profile README are written in two ways on purpose. When a visitor fixes GitHub to dark or light, GitHub rewrites every `(prefers-color-scheme: dark)` rule and drops any other condition in it. The rules for phones and reduced motion are therefore written `(prefers-color-scheme:dark)`, without the space, which GitHub leaves alone. Keep these colour-scheme rules as they are.
