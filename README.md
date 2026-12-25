@@ -36,7 +36,7 @@ I built it with my team for the Accenture AI Innovation Challenge 2026. It is li
 
 <br clear="all">
 
-<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/courser-dark-still.webp"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/courser-light-still.webp"><source type="image/avif" media="(prefers-color-scheme: dark)" srcset="assets/courser-dark.avif"><source type="image/avif" media="(prefers-color-scheme: light)" srcset="assets/courser-light.avif"><source media="(prefers-color-scheme: dark)" srcset="assets/courser-dark-still.webp"><img src="assets/courser-light-still.webp" width="400" align="right" alt="A knowledge graph of connected firms, drawn in points of light"></picture>
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/courser-dark-still.webp"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/courser-light-still.webp"><source type="image/avif" media="(prefers-color-scheme: dark)" srcset="assets/courser-dark.avif"><source type="image/avif" media="(prefers-color-scheme: light)" srcset="assets/courser-light.avif"><source media="(prefers-color-scheme: dark)" srcset="assets/courser-dark-still.webp"><img src="assets/courser-light-still.webp" width="400" align="right" alt="Rows of price curves standing like a mountain range, with one picked out in red, drawn in points of light"></picture>
 
 ### Courser Park Advisors, Bengaluru
 
@@ -56,15 +56,13 @@ I built it with my team for the Accenture AI Innovation Challenge 2026. It is li
 
 <p><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/reel-dark-still.webp"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/reel-light-still.webp"><source type="image/avif" media="(prefers-color-scheme: dark)" srcset="assets/reel-dark.avif"><source type="image/avif" media="(prefers-color-scheme: light)" srcset="assets/reel-light.avif"><source media="(prefers-color-scheme: dark)" srcset="assets/reel-dark-still.webp"><img src="assets/reel-light-still.webp" width="100%" alt="The same points turn into six projects, one after another: a candlestick chart, a blooming flower, a sound wave, a pair of lungs, a stack of papers and a truck route."></picture></p>
 
-| | |
-|---|---|
-| **[FinBuzz.AI](https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project)** ([live](https://finbuzz-ai.vercel.app/)) | Trading research by 5+ agents and 15+ MCP tools, with RAG over 600-page reports. First of 231 teams at AiroThon 2025. |
-| **[NanoVLM + Diffusion](https://github.com/PAWANPAHUNE/VLM-Diffusion-From-Scratch)** | A 5M-parameter vision-language model and a text-to-image diffusion model, written from scratch in PyTorch. |
-| **[Speech to text](https://github.com/PAWANPAHUNE/Speech-to-Text-Transformers-From-Scratch)** | Raw audio to characters with no pretrained parts: 6 attention layers, vector quantisation and CTC. |
-| **[Medical imaging](https://github.com/PAWANPAHUNE/End-to-End-Deep-Learning-Project-Multi-Label-Classification-Image-Segmentation-)** | Classifies chest cancer (93% validation accuracy) and outlines tumours (0.93 Dice). Docker, MLflow, DVC. |
-| **[arXiv curator](https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant)** | Collects new papers daily and answers questions about them. Airflow, OpenSearch, LangGraph, Ollama. |
-| **[Weather routing](https://github.com/PAWANPAHUNE/weather-aware-truck-routing)** ([live](https://weather-aware-truck-routing-ruddy.vercel.app)) | Compares truck routes by the weather you'll meet when you get there. |
-| **[Azure compliance engine](https://github.com/PAWANPAHUNE/Azure-Compliance-Ingestion-Engine)** | Checks video transcripts and on-screen text against regulations. LangGraph, FastAPI, Azure AI Search. |
+- **[FinBuzz.AI](https://github.com/PAWANPAHUNE/FINBUZZ.AI---Final-Project)** ([live](https://finbuzz-ai.vercel.app/)). Trading research by 5+ agents and 15+ MCP tools, with RAG over 600-page reports. First of 231 teams at AiroThon 2025.
+- **[NanoVLM + Diffusion](https://github.com/PAWANPAHUNE/VLM-Diffusion-From-Scratch)**. A 5M-parameter vision-language model and a text-to-image diffusion model, written from scratch in PyTorch.
+- **[Speech to text](https://github.com/PAWANPAHUNE/Speech-to-Text-Transformers-From-Scratch)**. Raw audio to characters with no pretrained parts: 6 attention layers, vector quantisation and CTC.
+- **[Medical imaging](https://github.com/PAWANPAHUNE/End-to-End-Deep-Learning-Project-Multi-Label-Classification-Image-Segmentation-)**. Classifies chest cancer (93% validation accuracy) and outlines tumours (0.93 Dice). Docker, MLflow, DVC.
+- **[arXiv curator](https://github.com/PAWANPAHUNE/ArXiv-Paper-Curator-Production-Grade-Agentic-RAG-Research-Assistant)**. Collects new papers daily and answers questions about them. Airflow, OpenSearch, LangGraph, Ollama.
+- **[Weather routing](https://github.com/PAWANPAHUNE/weather-aware-truck-routing)** ([live](https://weather-aware-truck-routing-ruddy.vercel.app)). Compares truck routes by the weather you'll meet when you get there.
+- **[Azure compliance engine](https://github.com/PAWANPAHUNE/Azure-Compliance-Ingestion-Engine)**. Checks video transcripts and on-screen text against regulations. LangGraph, FastAPI, Azure AI Search.
 
 I also took first place in the ESG challenge at Techfest, IIT Bombay, in 2024.
 
